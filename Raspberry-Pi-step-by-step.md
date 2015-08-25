@@ -15,12 +15,12 @@ Allow user `pi` to manage CUPS printers
 sudo adduser pi lpadmin
 ```
 
-The CUPS server is managed via the web browser. If you plan to use a web browser on the Pi, then visit [http://localhost:631](http://localhost:631). If you plan to use a web browser on another machine, then allow CUPS remote administration
+The CUPS server is managed via the web browser. Allow CUPS remote administration
 ```sh
 sudo cupsctl --remote-admin
 ```
 
-Now visit `https://IP-address-of-RPi:631`. Click "Administration", then click "Add Printer" to add your printer to the CUPS server.
+Visit `https://IP-address-of-RPi:631`. Click "Administration", then click "Add Printer" to add your printer to the CUPS server.
 
 ##### Install the [Go programming language](https://golang.org/) version 1.4
 ```sh
@@ -31,7 +31,7 @@ git checkout go1.4.2
 ./all.bash
 ```
 
-##### Install version 1.5 of the Go programming language (this requires Go 1.4)
+##### Install the Go programming language version 1.5 (this requires Go 1.4; [long story](https://docs.google.com/document/d/1OaatvGhEAq7VseQ9kkavxKNAfepWy2yhPUBs96FGV28/view))
 ```sh
 cd
 git clone https://go.googlesource.com/go go1.5
