@@ -1,5 +1,3 @@
-# Raspberry Pi step-by-step
-
 **These instructions don't work yet, but I will update this line when the bug is fixed.**
 
 Starting with a fresh [Raspbian installation](https://www.raspberrypi.org/downloads/raspbian/), here are the steps to install the CUPS Connector. This takes a few hours. Everything is performed from the shell, as a non-root user (`pi` for example).
