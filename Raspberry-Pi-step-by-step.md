@@ -89,7 +89,7 @@ connector &
 The connector logs to to `/tmp/connector.INFO` (and others) by default. You can change that with the `-log_dir="/path/to/logs/directory"` flag.
 
 ##### Start on reboot
-Edit `/etc/rc.local`, add these lines at the end
+Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
 
 ```sh
 # CUPS Connector:
