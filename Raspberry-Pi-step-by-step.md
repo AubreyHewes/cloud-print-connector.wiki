@@ -20,7 +20,7 @@ git checkout go1.4.2
 ./all.bash
 ```
 
-##### Install the version 1.5 of the Go programming language (this requires Go 1.4)
+##### Install version 1.5 of the Go programming language (this requires Go 1.4)
 ```sh
 cd
 git clone https://go.googlesource.com/go go1.5
