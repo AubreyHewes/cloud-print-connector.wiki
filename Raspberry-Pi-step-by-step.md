@@ -71,7 +71,6 @@ Edit `/etc/rc.local`, add these lines at the end
 ```sh
 # CUPS Connector:
 #   sleep:     hack to wait for the network interface to come up
-#   60:        sleep for 60 seconds
 #   su ... pi: run as user "pi"
 #   --login:   environment similar to "pi" instead of "root"
 #   --command: run this thing
