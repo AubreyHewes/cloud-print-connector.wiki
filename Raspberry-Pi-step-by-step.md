@@ -4,11 +4,11 @@
 
 Starting with a fresh [Raspbian installation](https://www.raspberrypi.org/downloads/raspbian/), here are the steps to install the CUPS Connector. This takes a few hours. Everything is performed from the shell, as a non-root user (`pi` for example).
 
-##### Install packages required to build the connector
+##### Install required packages
 ```sh
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install build-essential git libcups2-dev libsnmp-dev libavahi-client-dev
+sudo apt-get install build-essential git cups libcups2-dev libsnmp-dev libavahi-client-dev
 ```
 
 ##### TODO setup CUPS
