@@ -77,5 +77,5 @@ Edit `/etc/rc.local`, add these lines at the end
 #   --command: run this thing
 #   &:         run the command "in the background"
 sleep 60
-su --login --command "go/bin/connector" pi &
+su --login --command connector pi &
 ```
