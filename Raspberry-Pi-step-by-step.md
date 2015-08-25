@@ -33,7 +33,7 @@ git checkout go1.5
 ```sh
 cd
 echo ‘GOPATH=$HOME/go’ >> .profile
-echo ‘PATH="$HOME/go1.5/bin:$GOPATH/bin:$PATH"’ >> .profile
+echo ‘PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"’ >> .profile
 source .profile
 ```
 
