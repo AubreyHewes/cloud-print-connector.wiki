@@ -92,3 +92,12 @@ Edit `/etc/rc.local`, add these lines at the end
 sleep 60
 su --login --command connector pi &
 ```
+
+##### Update to a newer version
+TODO
+
+Many releases include new features that require new configuration settings. You can automatically set the defaults with `connector-util` like this
+```sh
+cd
+connector-util -update-config-file
+```
