@@ -11,7 +11,7 @@ sudo apt-get install build-essential git cups libcups2-dev libsnmp-dev libavahi-
 
 ##### TODO setup CUPS
 
-##### Install the [Go programming language](https://golang.org/)
+##### Install the [Go programming language](https://golang.org/) version 1.4
 ```sh
 cd
 git clone https://go.googlesource.com/go go1.4
