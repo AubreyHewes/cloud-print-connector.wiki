@@ -53,11 +53,11 @@ connector-init
 ```
 
 ##### /var/run/wtf???
-The connector uses a socket file at `/var/run/cups-connector/monitor.sock` which means that you need to make sure that
+The connector uses a socket file at `/var/run/cups-connector/monitor.sock` which means that you need to make sure that the directory `/var/run/cups-connector`
 
-1. `/var/run/cups-connector` exists **and**
-2. is writeable by the user/group that the connector will run as **and**
-3. exists on boot, before the connector runs.
+1. exists **and**
+2. exists on boot, before the connector runs **and**
+3. is writeable by the user/group that the connector will run as
 
 *If you don't want to bother with all that*, then edit `cups-connector.config.json` (the config file you just created with `connector-init`) and change
 
