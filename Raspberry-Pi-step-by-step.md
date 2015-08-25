@@ -32,7 +32,7 @@ git checkout go1.5
 ##### Configure Go
 ```sh
 cd
-echo ‘GOPATH=$HOME/go’ >> .profile
+echo ‘export GOPATH=$HOME/go’ >> .profile
 echo ‘PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"’ >> .profile
 source .profile
 ```
