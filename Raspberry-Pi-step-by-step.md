@@ -86,7 +86,7 @@ Now the connector is running in the current shell. To quit, ctrl-C. To run the c
 connector &
 ```
 
-Logs to to `/tmp` by default, you can change that with the `-log_dir="/blah"` flag.
+The connector logs to to `/tmp/connector.INFO` (and others) by default. You can change that with the `-log_dir="/path/to/logs/directory"` flag.
 
 ##### Start on reboot
 Edit `/etc/rc.local`, add these lines at the end
