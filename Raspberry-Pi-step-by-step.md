@@ -65,6 +65,18 @@ to
 
 ```"monitor_socket_filename": "/tmp/cups-connector-monitor.sock",```
 
+##### Run the connector
+```sh
+connector
+```
+
+Now the connector is running in the current shell. To quit, ctrl-C. To run the connector "in the background"
+```sh
+connector &
+```
+
+Logs to to `/tmp` by default, you can change that with the `-log_dir="/blah"` flag.
+
 ##### Start on reboot
 Edit `/etc/rc.local`, add these lines at the end
 
