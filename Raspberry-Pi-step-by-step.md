@@ -1,6 +1,6 @@
 **These instructions don't work yet, but I will update this line when the bug is fixed.**
 
-Starting with a fresh [Raspbian installation](https://www.raspberrypi.org/downloads/raspbian/), here are the steps to install the CUPS Connector. This takes a few hours. Everything is performed from the shell, as a non-root user (`pi` for example).
+Starting with a fresh [Raspbian installation](https://www.raspberrypi.org/downloads/raspbian/), here are the steps to install the CUPS Connector. This takes a few hours. Everything is performed from the shell, as the user `pi`.
 
 ##### Install required packages
 ```sh
@@ -9,7 +9,18 @@ sudo apt-get upgrade
 sudo apt-get install build-essential git cups libcups2-dev libsnmp-dev libavahi-client-dev
 ```
 
-##### TODO setup CUPS
+##### Configure CUPS
+Allow user `pi` to manage CUPS printers
+```sh
+sudo adduser pi lpadmin
+```
+
+The CUPS server is managed via the web browser. If you plan to use a web browser on the Pi, then visit [http://localhost:631](http://localhost:631). If you plan to use a web browser on another machine, then allow CUPS remote administration
+```sh
+sudo cupsctl --remote-admin
+```
+
+Now visit `https://IP-address-of-RPi:631`. Click "Administration", then click "Add Printer" to add your printer to the CUPS server.
 
 ##### Install the [Go programming language](https://golang.org/) version 1.4
 ```sh
