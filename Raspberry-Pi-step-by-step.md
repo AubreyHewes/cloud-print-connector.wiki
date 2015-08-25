@@ -98,6 +98,5 @@ TODO
 
 Many releases include new features that require new configuration settings. You can automatically set the defaults with `connector-util` like this
 ```sh
-cd
 connector-util -update-config-file
 ```
