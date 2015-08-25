@@ -102,13 +102,12 @@ sleep 60
 su --login --command connector pi &
 ```
 
-##### Update to a newer version
-In order to get the freshest version of the connector, simply re-run these `go get` commands
+##### Update to the freshest version
 ```sh
-go get github.com/google/cups-connector/connector
-go get github.com/google/cups-connector/connector-init
-go get github.com/google/cups-connector/connector-monitor
-go get github.com/google/cups-connector/connector-util
+go get -u github.com/google/cups-connector/connector
+go get -u github.com/google/cups-connector/connector-init
+go get -u github.com/google/cups-connector/connector-monitor
+go get -u github.com/google/cups-connector/connector-util
 ```
 
 Many releases include new features that require new configuration settings. You can automatically add these new settings with default values like this
