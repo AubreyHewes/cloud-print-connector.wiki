@@ -30,6 +30,7 @@ CUPS Connector setup, the easy way
 
 CUPS Connector setup, with config file
 - run connector-init
+- run connector-util -upgrade-config-file after updates
 
 CUPS Connector CLI tools
 - connector-util
@@ -42,3 +43,7 @@ Connector build
 - install go
 - install dependent libraries
 - go get blah
+
+Getting support
+- when/how to file a GitHub issue
+- Chrome license users can get help at TODO
