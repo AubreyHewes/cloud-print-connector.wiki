@@ -16,7 +16,7 @@ This project is the GCP CUPS Connector. It registers the printers on a CUPS serv
 
 - Implemented in the [Go programming language](https://en.wikipedia.org/wiki/Go_(programming_language)), which is fast, expressive, and very good at concurrency.
   - Lives happily on a Raspberry Pi with one printer.
-  - Lives happily under heavy use with over 200 printers.
+  - Lives happily under heavy use serving hundreds printers.
 - Makes managing multiple printers very easy.
   - One CUPS server, one CUPS Connector, hundreds of printers.
   - Even if some of your printers are GCP-native, it might make sense to put them behind the CUPS Connector for centralized management.
