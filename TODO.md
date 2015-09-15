@@ -1,4 +1,4 @@
-What is Google Cloud Print?
+What is Google Cloud Print? (DONE)
 - driverless printing
  - printer advertises all capabilities
  - print jobs are payload+ticket
@@ -43,6 +43,8 @@ Connector build
 - install go
 - install dependent libraries
 - go get blah
+
+Common problems
 
 Getting support
 - when/how to file a GitHub issue
