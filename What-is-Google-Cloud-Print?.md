@@ -17,7 +17,7 @@ Printers that communicate via the GCP backend service require an Internet connec
  - must have reliable Internet access.
  - are not affected by access points in isolation mode because client and printer never communicate directly.
 
-In all, three network connections are created by the printer:
+Three network connections are created by the printer:
 
 server DNS name | port | protocol | description
 ----------------|----------|------|------------
@@ -38,3 +38,9 @@ Printers that communicate locally are great for homes and small companies:
  - [announce their presence](https://developers.google.com/cloud-print/docs/privet#discovery) to all clients within the local subnet.
  - have an [HTTP server](https://developers.google.com/cloud-print/docs/privet#api) to provide detailed self-description, and to accept print jobs.
  - Printers with small memory capacity and/or slow processors depend on the GCP backend to handle print job processing, like format conversion (PDF to PWG Raster) and content adjustments (margin adjustments, fit-to-page, collation, ordering). These printers may require Internet access, or may provide more features when an Internet connection is available.
+
+Printers communicate two ways:
+mode | port | description
+-----|------|------------
+mDNS + DNS-SD | multicast to port 5353   | [announce presence](https://developers.google.com/cloud-print/docs/privet#discovery) to clients within multicast domain
+HTTP          | listen on arbitrary port | TODO(jacobmarble) continue here
