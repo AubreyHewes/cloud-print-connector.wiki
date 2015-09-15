@@ -13,7 +13,7 @@ What is Google Cloud Print? (DONE)
  - requires reliable Internet connection
  - GCP, OAuth, XMPP, port numbers and protocols
 
-What is a/the connector?
+What is a/the connector? (DONE)
 - connects "traditional" printers to GCP
  - Chrome connector
  - CUPS connector
