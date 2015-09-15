@@ -40,6 +40,7 @@ Printers that communicate locally are great for homes and small companies:
  - Printers with small memory capacity and/or slow processors depend on the GCP backend to handle print job processing, like format conversion (PDF to PWG Raster) and content adjustments (margin adjustments, fit-to-page, collation, ordering). These printers may require Internet access, or may provide more features when an Internet connection is available.
 
 Printers communicate two ways:
+
 mode | port | description
 -----|------|------------
 mDNS + DNS-SD | multicast to port 5353   | [announce presence](https://developers.google.com/cloud-print/docs/privet#discovery) to clients within multicast domain
