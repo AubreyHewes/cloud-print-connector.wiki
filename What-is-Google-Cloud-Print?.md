@@ -37,6 +37,8 @@ Printers that communicate locally are great for homes and small companies:
  - manage their own print queues, pushing back on clients as needed.
  - announce their presence to all clients within the local subnet.
  - have an HTTP server to provide detailed self-description, and to accept print jobs.
+ - requires that the network policy, or WiFi access point, not isolate the printer from the client. Some access points call this "isolation mode".
+ - requires that the network policy allow [multicast](https://en.wikipedia.org/wiki/IP_multicast) for mDNS discovery
  - most depend on the GCP backend to handle print job processing, like format conversion (PDF to PWG Raster) and content adjustments (margin adjustments, fit-to-page, collation, ordering). These printers may require Internet access, or may provide more features when an Internet connection is available.
 
 Two network connections are created by the printer:
