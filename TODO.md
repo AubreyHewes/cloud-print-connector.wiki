@@ -39,7 +39,7 @@ CUPS Connector CLI tools
 CUPS Connector config file
 - outline every parameter
 
-Connector build
+Connector build (DONE)
 - install go
 - install dependent libraries
 - go get blah
