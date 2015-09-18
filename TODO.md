@@ -44,7 +44,7 @@ Connector build
 - install dependent libraries
 - go get blah
 
-Common problems
+Common problems (DONE)
 
 Getting support
 - when/how to file a GitHub issue
