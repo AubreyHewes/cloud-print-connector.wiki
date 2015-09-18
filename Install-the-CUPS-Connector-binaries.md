@@ -13,7 +13,7 @@ Fedora 22:
 
 OpenSUSE 13.2:
 ```sh
-sudo zypper install cups-libs libavahi-client3
+sudo zypper install cups-libs libavahi-client3 avahi
 ```
 
 TODO: finish
