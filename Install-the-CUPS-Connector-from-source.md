@@ -23,6 +23,11 @@ If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one
 $ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev git
 ```
 
+Fedora 22:
+```sh
+sudo dnf install gcc cups-devel avahi-devel net-snmp-devel
+```
+
 ### OS X
 
 Install XCode: https://itunes.apple.com/us/app/xcode/id497799835
