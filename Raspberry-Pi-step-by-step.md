@@ -6,10 +6,6 @@ $ sudo apt-get update
 $ sudo apt-get upgrade
 ```
 
-### Install Go
-
-Follow [these instructions](Build-Go-from-source)
-
 ### Setup CUPS
 
 Install CUPS
@@ -29,7 +25,15 @@ $ sudo cupsctl --remote-admin
 
 Visit `https://IP-address-of-RPi:631`. Click "Administration", then "Add Printer" to add your printer to the CUPS server.
 
-### Run the connector
+### Install Go
+
+Follow [these instructions](Build-Go-from-source)
+
+### Install the CUPS Connector
+
+Follow [these directions](Install-the-CUPS-Connector)
+
+### Run the CUPS Connector
 ```sh
 $ connector
 ```
