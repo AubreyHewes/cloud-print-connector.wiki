@@ -24,4 +24,4 @@ Run the connector:
 $ connector
 ```
 
-If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the new printer from a GCP client, like the Chrome browser.
+If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the newly available GCP printer(s) from a GCP client, like the Chrome browser.
