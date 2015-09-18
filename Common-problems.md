@@ -1,6 +1,6 @@
 ## Run
 ```
-user@debian:~$ connector
+$ connector
 E0914 23:30:21.437047    8860 connector.go:33] Google Cloud Print CUPS Connector version DEV-linux
 Google Cloud Print CUPS Connector version DEV-linux
 E0914 23:30:24.203739    8860 connector.go:119] Ready to rock as proxy 'my-proxy'
