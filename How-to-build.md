@@ -16,10 +16,11 @@ Install a few dev packages. The connector uses:
 - [CUPS](http://www.cups.org/) to, you know, print
 - [Net-SNMP](http://www.net-snmp.org/) to collect extra status info directly from printers
 - [Avahi](http://avahi.org/) to announce it's presence via mDNS/DNS-SD
+- [git](https://git-scm.com/) to clone the GitHub repository
 
 If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one-liner will get all dependencies:
 ```
-$ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev
+$ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev git
 ```
 
 ### OS X
