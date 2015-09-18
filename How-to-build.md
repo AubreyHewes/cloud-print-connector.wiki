@@ -2,7 +2,12 @@
 
 We regularly develop and test with Ubuntu 14.04. Release binaries are built with Debian 7 and Raspbian 7.
 
-[Install Go](https://golang.org/doc/install). Don't use your distribution's package because it's either out of date, or will be soon. In particular, Go >= 1.4 is build.
+[Install Go](https://golang.org/doc/install). Don't use your distribution's package because it's either out of date, or will be soon. In particular, Go >= 1.4 is build. To check what version of Go you have:
+
+```
+$ go version
+go version go1.5.1 linux/arm
+```
 
 Install a few dev packages. The connector uses:
 - build tools to interface with C libraries [via cgo](https://golang.org/cmd/cgo/)
@@ -45,6 +50,17 @@ $ go get github.com/google/cups-connector/...
 
 ## Other operating systems
 
+It should work on any BSD, but no one has tried yet. If you try, let us know with GitHub issue.
+
 The CUPS Connector won't build on Windows. Maybe some day.
 
-It should work on any BSD, but no one has tried yet. If you try, let us know with GitHub issue.
+## What you get
+
+You should now have four new binaries.
+
+binary              | purpose
+------------------- | -------
+`connector`         | Runs for long periods of time, shares CUPS printers, processes print jobs.
+`connector-init`    | Handy tool to create a new config file.
+`connector-monitor` | Gathers various information about the running connector, reports results to stdout.
+`connector-util`    | Tool to upgrade a config file after a release, delete all printers, future tasks.
