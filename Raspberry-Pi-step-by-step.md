@@ -38,7 +38,7 @@ Follow [these directions](Install-the-CUPS-Connector)
 $ connector
 ```
 
-Now the connector is running in the current shell. Ctrl-C to quit. To run the connector in the background
+The connector is running in the current shell. Ctrl-C to quit. To run the connector in the background
 ```sh
 $ connector &
 ```
