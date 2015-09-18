@@ -1,4 +1,6 @@
-## Linux
+## Get ready
+
+### Linux
 
 We regularly develop and test with Ubuntu 14.04. Release binaries are built with Debian 7 and Raspbian 7.
 
@@ -20,13 +22,7 @@ If your distro is based on Debian, this one-liner will do:
 $ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev
 ```
 
-Now get the CUPS Connector, and we're done.
-
-```
-$ go get github.com/google/cups-connector/...
-```
-
-## OS X
+### OS X
 
 Install XCode: https://itunes.apple.com/us/app/xcode/id497799835
 
@@ -42,19 +38,17 @@ Accept the license agreement:
 $ xcodebuild -license
 ```
 
-Now get the CUPS Connector, and we're done.
+### Other operating systems
+
+It should work on any BSD, but no one has tried yet. If you try, let us know with GitHub issue.
+
+The CUPS Connector is incompatible with Windows. Maybe some day.
+
+## Build
 
 ```
 $ go get github.com/google/cups-connector/...
 ```
-
-## Other operating systems
-
-It should work on any BSD, but no one has tried yet. If you try, let us know with GitHub issue.
-
-The CUPS Connector won't build on Windows. Maybe some day.
-
-## What you get
 
 You should now have four new binaries.
 
