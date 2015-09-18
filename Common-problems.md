@@ -1,4 +1,6 @@
 ## Run
+
+### "4097 Error in the pull function"
 ```
 $ connector
 E0914 23:30:21.437047    8860 connector.go:33] Google Cloud Print CUPS Connector version DEV-linux
