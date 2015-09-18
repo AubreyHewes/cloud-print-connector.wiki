@@ -31,7 +31,7 @@ Since there aren't official binaries for the Raspberry Pi, you must either find 
 
 ### Install the CUPS Connector
 
-Follow [these directions](Install-the-CUPS-Connector).
+Follow [these directions](Install-the-CUPS-Connector-from-source).
 
 ### Run the CUPS Connector
 ```sh
