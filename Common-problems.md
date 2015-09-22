@@ -18,6 +18,31 @@ $ CUPS_ENCRYPTION=NEVER connector
 
 Encryption can also be turned off in `/etc/cups/client.conf`.
 
+### "Failed to register my-printer locally: Failed to add Avahi group: Not permitted"
+This error occurs when the Avahi daemon is configured to disallow publishing. A complete log entry:
+
+```
+W0922 11:44:22.777678   29547 printermanager.go:116] Failed to register my-printer locally: Failed to add Avahi group: Not permitted
+```
+
+You can change the Avahi daemon config in `/etc/avahi/avahi-daemon.conf` from:
+```
+...
+[publish]
+disable-publishing=yes
+disable-user-service-publishing=yes
+...
+```
+
+to:
+```
+...
+[publish]
+disable-publishing=no
+disable-user-service-publishing=no
+...
+```
+
 ## Build
 
 ## Config
