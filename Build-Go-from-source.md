@@ -13,7 +13,7 @@ $ sudo apt-get install git build-essential
 ```sh
 $ git clone https://go.googlesource.com/go ~/go1.4
 $ cd ~/go1.4/src
-$ git checkout go1.4.2
+$ git checkout go1.4.3
 $ ./all.bash
 ```
 
