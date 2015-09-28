@@ -29,18 +29,6 @@ Visit `https://IP-address-of-RPi:631`. Click "Administration", then "Add Printer
 
 Follow [these directions](Install).
 
-### Run the CUPS Connector
-```sh
-$ connector
-```
-
-The connector is running in the current shell. Ctrl-C to quit. To run the connector in the background
-```sh
-$ connector &
-```
-
-The connector logs to to `/tmp/connector.INFO` (and others) by default.
-
 ### Start automatically on boot
 Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
 
