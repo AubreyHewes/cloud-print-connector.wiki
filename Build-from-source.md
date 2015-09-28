@@ -60,7 +60,7 @@ You should now have two new binaries: `gcp-cups-connector` and `gcp-cups-connect
 
 ## Compiling Go
 
-If you need to install Go from source (because there isn't a binary for your platform at https://golang.org/dl) then this might help. You will need:
+If you need to install Go from source (because there isn't a Go binary for your platform at https://golang.org/dl) then this might help. You will need:
 
 - [git](https://git-scm.com/), to clone the GitHub repository
 - C toolchain, to compile the Go compiler
