@@ -25,13 +25,9 @@ $ sudo cupsctl --remote-admin
 
 Visit `https://IP-address-of-RPi:631`. Click "Administration", then "Add Printer" to add your printer to the CUPS server.
 
-### Install Go
-
-Since there aren't official binaries for the Raspberry Pi, you must either find unofficial binaries, or follow [these instructions](Build-Go-from-source) to build Go from source.
-
 ### Install the CUPS Connector
 
-Follow [these directions](Install-the-CUPS-Connector-from-source).
+Follow [these directions](Install-from-binaries).
 
 ### Run the CUPS Connector
 ```sh
