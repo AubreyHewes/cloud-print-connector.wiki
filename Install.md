@@ -8,7 +8,7 @@ If you need to share the printers with Google Cloud Print clients on Android, iO
 
 Visit https://github.com/google/cups-connector/releases/latest to download binaries for your platform. If binaries aren't available for your platform, then visit [Build from source](Build-from-source).
 
-Extract the .tar.gz file you downloaded. You'll find two executables:
+Extract the .tar.gz file you downloaded. You'll find two binary executables:
 
 - `gcp-cups-connector`
  - shares CUPS printers
