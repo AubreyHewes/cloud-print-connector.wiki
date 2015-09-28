@@ -20,7 +20,7 @@ Extract the .tar.gz file you downloaded. You'll find two binary executables:
  - delete all printers
  - collect monitoring values
 
-## Prepare platform
+## Prepare the platform
 
 Before running the connector, make sure that the necessary client libraries are available: CUPS and Avahi.
 
