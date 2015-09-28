@@ -34,7 +34,7 @@ OpenSUSE 13.2:
 $ sudo zypper install cups-libs libavahi-client3 avahi
 ```
 
-The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [build from source](Install-from-source).
+The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [Build from source](Build-from-source).
 
 ## Run the CUPS Connector
 
