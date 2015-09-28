@@ -22,17 +22,17 @@ What is a/the connector? (DONE)
  - can manage multiple printers in once place
  - is much easier to update than printer firmware
 
-CUPS Connector setup, the easy way
+CUPS Connector setup, the easy way (DONE)
 - you get local-only printing
 - download binary
 - install dependent libraries
 - run without config file
 
 CUPS Connector setup, with config file
-- run connector-init
-- run connector-util -upgrade-config-file after updates
+- run gcp-cups-connector-init
+- run gcp-cups-connector-util -upgrade-config-file after updates
 
-CUPS Connector CLI tools
+CUPS Connector util
 - connector-util
 - connector-monitor
 
