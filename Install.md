@@ -48,4 +48,24 @@ Run the connector:
 $ gcp-cups-connector
 ```
 
-Ctrl-C will stop the connector. If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the newly available GCP printer(s) from a Chrome browser.
+The connector logs to to `/tmp/connector.INFO` (and others) by default.
+
+If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the newly available GCP printer(s) from a Chrome browser.
+
+Ctrl-C will stop the connector.
+
+## Run automatically on boot
+There are many ways to do this. This is a simple method that works well for a Raspberry Pi.
+
+Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
+
+```sh
+# CUPS Connector:
+#   sleep:     hack to wait for the network interface to come up
+#   su ... pi: run as user "pi"
+#   --login:   environment similar to "pi" instead of "root"
+#   --command: run this thing
+#   &:         run the command "in the background"
+sleep 60
+su --login --command gcp-cups-connector pi &
+```
