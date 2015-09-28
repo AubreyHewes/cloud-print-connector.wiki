@@ -4,11 +4,23 @@ These instructions will result in sharing all printers on your CUPS server with 
 
 If you need to share the printers with Google Cloud Print clients on Android, iOS, or Windows, or if you need to share the printers with clients not on the local subnet, then visit TODO after completing these steps.
 
-### Get the binaries
+## Get the binaries
 
-Visit https://github.com/google/cups-connector/releases/latest to download binaries for your platform. If binaries aren't available for your platform, then you need to [install from source](Install-from-source).
+Visit https://github.com/google/cups-connector/releases/latest to download binaries for your platform. If binaries aren't available for your platform, then visit [Build from source](Build-from-source).
 
-### Prepare platform
+Extract the .tar.gz file you downloaded. You'll find two executables:
+
+- `gcp-cups-connector`
+ - shares CUPS printers
+ - processes print jobs
+ - runs for long periods of time
+- `gcp-cups-connector-util`
+ - create a new config file
+ - upgrade a config file after a release
+ - delete all printers
+ - collect monitoring values
+
+## Prepare platform
 
 Before running the connector, make sure that the necessary client libraries are available: CUPS and Avahi.
 
@@ -22,7 +34,7 @@ OpenSUSE 13.2:
 $ sudo zypper install cups-libs libavahi-client3 avahi
 ```
 
-The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. Fedora can be used to [compile from source](Install-from-source).
+The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [build from source](Install-from-source).
 
 ## Run the CUPS Connector
 
@@ -33,7 +45,7 @@ You will also need a running CUPS server. The standard CUPS client configuration
 
 Run the connector:
 ```sh
-$ connector
+$ gcp-cups-connector
 ```
 
 Ctrl-C will stop the connector. If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the newly available GCP printer(s) from a Chrome browser.
