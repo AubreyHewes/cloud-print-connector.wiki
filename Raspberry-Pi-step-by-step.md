@@ -27,7 +27,7 @@ Visit `https://IP-address-of-RPi:631`. Click "Administration", then "Add Printer
 
 ### Install the CUPS Connector
 
-Follow [these directions](Build-from-binaries).
+Follow [these directions](Install-from-binaries).
 
 ### Run the CUPS Connector
 ```sh
