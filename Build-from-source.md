@@ -1,9 +1,3 @@
-## Summary
-
-These instructions will result in sharing all printers on your CUPS server with Chrome, on the local subnet (mDNS broadcast domain) only. This is accomplished without creating/maintaining any config file.
-
-If you need to share the printers with Google Cloud Print clients on Android, iOS, or Windows, or if you need to share the printers with clients not on the local subnet, then visit TODO after completing these steps.
-
 ## Get ready
 
 ### Linux
@@ -62,27 +56,4 @@ The CUPS Connector is incompatible with Windows. Maybe some day.
 $ go get github.com/google/cups-connector/...
 ```
 
-You should now have two new binaries:
-- `gcp-cups-connector`
- - shares CUPS printers
- - processes print jobs
- - runs for long periods of time
-- `gcp-cups-connector-util`
- - create a new config file
- - upgrade a config file after a release
- - delete all printers
- - collect monitoring values
-
-## Run the CUPS Connector
-
-You will need a running CUPS server. The standard CUPS client configuration applies:
-- [`/etc/cups/client.conf`](https://www.cups.org/documentation.php/doc-1.5/ref-client-conf.html)
-- `~/.cups/client.conf`
-- environment variables `CUPS_SERVER` and `CUPS_ENCRYPTION`
-
-Run the connector:
-```sh
-$ connector
-```
-
-Ctrl-C will stop the connector. If any printers are installed on the CUPS server, then they should now be available locally via Google Cloud Print. Test this by printing to the newly available GCP printer(s) from a Chrome browser.
+You should now have two new binaries: `gcp-cups-connector` and `gcp-cups-connector-util`.
