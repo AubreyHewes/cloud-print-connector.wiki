@@ -16,16 +16,17 @@ Install a few dev packages. The connector uses:
 - [CUPS](http://www.cups.org/) to, you know, print
 - [Net-SNMP](http://www.net-snmp.org/) to collect extra status info directly from printers
 - [Avahi](http://avahi.org/) to announce it's presence via mDNS/DNS-SD
-- [git](https://git-scm.com/) to clone the GitHub repository
+- [Git](https://git-scm.com/) to clone Git repositories containing Go libraries and the CUPS Connector
+- [Bazaar](http://bazaar.canonical.com/) to clone Bazaar repositories containing Go libraries
 
 If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one-liner will get all dependencies:
 ```
-$ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev git
+$ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev git bzr
 ```
 
 Fedora 22:
 ```sh
-sudo dnf install gcc cups-devel avahi-devel net-snmp-devel
+sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
 ### OS X
