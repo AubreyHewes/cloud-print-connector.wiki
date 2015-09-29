@@ -22,16 +22,16 @@ Extract the .tar.gz file you downloaded. You'll find two binary executables:
 
 ## Prepare the platform
 
-Before running the connector, make sure that the necessary client libraries are available: CUPS and Avahi.
+Before running the connector, make sure that the necessary client libraries are available: CUPS and Avahi. Also, git and bzr are needed to fetch some Go dependencies.
 
 If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one-liner will get all dependencies:
 ```
-$ sudo apt-get install libcups2 libavahi-client3 avahi-daemon
+$ sudo apt-get install libcups2 libavahi-client3 avahi-daemon git bzr
 ```
 
 OpenSUSE 13.2:
 ```sh
-$ sudo zypper install cups-libs libavahi-client3 avahi
+$ sudo zypper install cups-libs libavahi-client3 avahi git bzr
 ```
 
 The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [Build from source](Build-from-source).
