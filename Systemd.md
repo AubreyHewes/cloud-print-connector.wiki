@@ -1,3 +1,11 @@
+There are few assumptions here:
+
+1. system user/group "gcp" exists
+2. gcp-cups-connector is located at /opt/gcp_cups_connector/gcp-cups-connector
+3. gcp user has execute rights to /opt/gcp_cups_connector/gcp-cups-connector
+4. cups-connector.config.json is located at /etc/gcp_cups_connector/cups-connector.config.json
+5. gcp user has read rights to /etc/gcp_cups_connector/cups-connector.config.json
+
 Create gcp.service file
 ```bash
 vi /etc/systemd/system/gcp.service
@@ -38,11 +46,3 @@ To check the status of the Google Cloud Print CUPS Connector service
 ```bash
 systemctl status gcp
 ```
-
-There are few assumptions here:
-
-1. system user/group "gcp" exists
-2. gcp-cups-connector is located at /opt/gcp_cups_connector/gcp-cups-connector
-3. gcp user has execute rights to /opt/gcp_cups_connector/gcp-cups-connector
-4. cups-connector.config.json is located at /etc/gcp_cups_connector/cups-connector.config.json
-5. gcp user has read rights to /etc/gcp_cups_connector/cups-connector.config.json
