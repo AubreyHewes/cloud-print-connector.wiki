@@ -45,5 +45,5 @@ Two network connections are created by the printer:
 
 mode | port | function
 -----|------|---------
-mDNS + DNS-SD | multicast, port 5353   | [announce presence](https://developers.google.com/cloud-print/docs/privet#discovery) to the local subnet
-HTTP          | listen, arbitrary port | [HTTP server](https://developers.google.com/cloud-print/docs/privet#api) provides detailed self-description, receives print jobs
+mDNS + DNS-SD | 5353, multicast        | [announce presence](https://developers.google.com/cloud-print/docs/privet#discovery) to the local subnet
+HTTP          | arbitrary port, listen | [HTTP server](https://developers.google.com/cloud-print/docs/privet#api) provides detailed self-description, receives print jobs
