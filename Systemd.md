@@ -1,4 +1,4 @@
-There are few assumptions here:
+It is assumed that:
 
 1. system user/group "gcp" exists
 2. gcp-cups-connector is located at /opt/gcp_cups_connector/gcp-cups-connector
