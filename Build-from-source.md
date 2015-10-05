@@ -90,8 +90,8 @@ $ ./all.bash
 
 ### Configure Go
 ```sh
-$ echo ‘export GOPATH=$HOME/go’ >> ~/.profile
-$ echo ‘PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"’ >> ~/.profile
+$ echo 'export GOPATH=$HOME/go' >> ~/.profile
+$ echo 'PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"' >> ~/.profile
 $ source ~/.profile
 $ go version
 go version go1.5.1 linux/arm
