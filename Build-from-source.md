@@ -59,7 +59,7 @@ $ go get github.com/google/cups-connector/...
 
 You should now have two new binaries: `gcp-cups-connector` and `gcp-cups-connector-util`.
 
-## Compiling Go
+## Footnote: Compiling Go
 
 If you need to install Go from source (because there isn't a Go binary for your platform at https://golang.org/dl) then this might help. You will need:
 
