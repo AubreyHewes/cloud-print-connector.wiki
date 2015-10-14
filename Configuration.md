@@ -26,9 +26,9 @@ Run the following command to create a config file called `gcp-cups-connector.con
 $ gcp-cups-connector-util -init
 ```
 
-To use the config file, run the connector:
+To use the config file, run the connector. The `-config-filename` flag is optional; without it, the connector will look for a file named `gcp-cups-connector.config.json`:
 ```sh
-$ gcp-cups-connector
+$ gcp-cups-connector -config-filename gcp-cups-connector.config.json
 ```
 
 ## Config parameters
