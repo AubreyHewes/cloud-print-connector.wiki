@@ -26,6 +26,11 @@ Run the following command to create a config file called `gcp-cups-connector.con
 $ gcp-cups-connector-util -init
 ```
 
+To use the config file, run the connector:
+```sh
+$ gcp-cups-connector
+```
+
 ## Config parameters
 
 TODO
