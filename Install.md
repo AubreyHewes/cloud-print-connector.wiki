@@ -54,6 +54,9 @@ If any printers are installed on the CUPS server, then they should now be availa
 
 Ctrl-C will stop the connector.
 
+## Create a config file
+This would be a good time to [create a config file](Configuration), if you need one.
+
 ## Run automatically on boot
 There are many ways to do this. This is a simple method that works well for a Raspberry Pi.
 
