@@ -64,11 +64,12 @@ Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
 
 ```sh
 # CUPS Connector:
-#   sleep:     hack to wait for the network interface to come up
-#   su ... pi: run as user "pi"
-#   --login:   environment similar to "pi" instead of "root"
-#   --command: run this thing
-#   &:         run the command "in the background"
+#   sleep:                                      hack to wait for the network interface to come up
+#   su ... pi:                                  run as user "pi"
+#   --login:                                    environment similar to "pi" instead of "root"
+#   --command:                                  run this thing
+#   /home/pi/cups-connector/gcp-cups-connector: thing to run
+#   &:                                          run the command "in the background"
 sleep 60
-su --login --command gcp-cups-connector pi &
+su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 ```
