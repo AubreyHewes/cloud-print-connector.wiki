@@ -28,6 +28,8 @@ option | description
 `copy_printer_info_to_display_name` | Use the CUPS `printer-info` printer attribute as the Google Cloud Print display name. Otherwise, the `printer-name` attribute is used.
 `prefix_job_id_to_job_title` | Adds the Google Cloud Print job ID to the beginning of the CUPS print job title. This can be useful for debugging.
 `display_name_prefix` | Adds a prefix to the GCP printer name.
+`monitor_socket_filename` | The tool `gcp-cups-connector-util -monitor` uses this socket to query the connector. The default value places this file in `/tmp` but a more traditional location is `/var/spool`.
+`
 
 ### Options unique to cloud printing
 
@@ -41,3 +43,11 @@ option | description
 `share_scope` | The group or user to automatically share printers with, indicated with an email address.
 `proxy-name` | This is the name given to one instance of the connector. If you only have one connector, then the name can be anything. If you have more than one connector, be sure to give each connector a unique name.
 `gcp_max_concurrent_downloads` | Limits the maximum quantity of job payloads (normally PDF file) to be downloaded at once. If you have a very busy print server, and have a fast Internet connection, then it might make sense to increase this value.
+*`xmpp_ping_timeout` | The CUPS Connector pings the XMPP server periodically. An error state is detected when this timeout is exceeded.
+`gcp_base_url` | The base URL to access the Google Cloud Print cloud service. **Do not change.**
+`xmpp_server` | The FQDN for Google's XMPP service. **Do not change.**
+`xmpp_port` | The port number for Google's XMPP service. The default value is 443, which should work with any firewall.
+`gcp_oauth_client_id` | Identifies the CUPS Connector to the Google Cloud Print cloud service. **Do not change.**
+`gcp_oauth_client_secret` | Goes along with the Client ID. Not actually secret. **Do not change.**
+`gcp_oauth_auth_url` | Google's OAuth2 authentication URL. **Do not change.**
+`gcp_oauth_token_url` | Google's OAuth2 token URL. **Do not change.**
