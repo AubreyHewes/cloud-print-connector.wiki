@@ -49,7 +49,7 @@ option | description
 `robot_refresh_token` | This token is used to authenticate HTTP requests and the XMPP conversation, to the Google Cloud Print cloud service. This token is like a password for the connector, so it's important that you treat it as such.
 `user_refresh_token` | This token is used to authenticate automatic sharing requests to the Google Cloud Print cloud service. This token is a bit more sensitive than `robot_refresh_token`, as it can be used outside of the context of the connector.
 `share_scope` | The group or user to automatically share printers with, indicated with an email address.
-`proxy-name` | This is the name given to one instance of the connector. If you only have one connector, then the name can be anything. If you have more than one connector, be sure to give each connector a unique name.
+`proxy_name` | This is the name given to one instance of the connector. If you only have one connector, then the name can be anything. If you have more than one connector, be sure to give each connector a unique name.
 `gcp_max_concurrent_downloads` | Limits the maximum quantity of job payloads (normally PDF file) to be downloaded at once. If you have a very busy print server, and have a fast Internet connection, then it might make sense to increase this value.
 *`gcp_base_url` | The base URL to access the Google Cloud Print cloud service. **Do not change.**
 `xmpp_server` | The FQDN for Google's XMPP service. **Do not change.**
