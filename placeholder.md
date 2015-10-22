@@ -22,7 +22,12 @@ option | description
 `cups_connect_timeout` | How much patience to apply when opening a new connection to the CUPS server.
 `cups_job_queue_size` | Limits the quantity of jobs queued in the CUPS server. Excess jobs wait in the connector queue.
 `cups_printer_poll_interval` | The interval between checking the CUPS server for printer changes (state, PPD). When the connector is on the same host as the CUPS server, this value can safely be very small, say `10s`, to keep printer state updated in the Google Cloud Print cloud service.
-`cups_printer_attributes` | CUPS printer attributes are converted to CDD tags. This can be used to remotely monitor a CUPS printer attribute via Google Cloud Print.
+`cups_printer_attributes` | CUPS printer attributes are converted to CDD tags. This can be used to remotely monitor a CUPS printer attribute via Google Cloud Print. The default list of attributes are required for the CUPS Connector to function properly.
+`cups_job_full_username` | Whether to use the full username (joe@example.com instead of joe) to create CUPS jobs.
+`cups_ignore_raw_printers` | Raw printers are ignored by default; change that here.
+`copy_printer_info_to_display_name` | Use the CUPS `printer-info` printer attribute as the Google Cloud Print display name. Otherwise, the `printer-name` attribute is used.
+`prefix_job_id_to_job_title` | Adds the Google Cloud Print job ID to the beginning of the CUPS print job title. This can be useful for debugging.
+`display_name_prefix` | Adds a prefix to the GCP printer name.
 
 ### Options unique to cloud printing
 
