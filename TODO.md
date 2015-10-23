@@ -36,7 +36,7 @@ CUPS Connector util
 - connector-util
 - connector-monitor
 
-CUPS Connector config file
+CUPS Connector config file (DONE)
 - outline every parameter
 
 Connector build (DONE)
