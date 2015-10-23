@@ -50,13 +50,13 @@ option | description
 `user_refresh_token` | This token is used to authenticate automatic sharing requests to the Google Cloud Print cloud service. This token is a bit more sensitive than `robot_refresh_token`, as it can be used outside of the context of the connector.
 `share_scope` | The group or user to automatically share printers with, indicated with an email address.
 `proxy_name` | This is the name given to one instance of the connector. If you only have one connector, then the name can be anything. If you have more than one connector, be sure to give each connector a unique name.
-*`xmpp_server` | The FQDN for Google's XMPP service. **Do not change.**
-*`xmpp_port` | The port number for Google's XMPP service. The default value is 443, which should work with any firewall.
-*`xmpp_ping_timeout` | The CUPS Connector pings the XMPP server periodically. An error state is detected when this timeout is exceeded.
-*`xmpp_ping_interval_default` | Interval between XMPP pings.
-*`gcp_base_url` | The base URL to access the Google Cloud Print cloud service. **Do not change.**
-*`gcp_oauth_client_id` | Identifies the CUPS Connector to the Google Cloud Print cloud service. **Do not change.**
-*`gcp_oauth_client_secret` | Goes along with the Client ID. Not actually secret. **Do not change.**
-*`gcp_oauth_auth_url` | Google's OAuth2 authentication URL. **Do not change.**
-*`gcp_oauth_token_url` | Google's OAuth2 token URL. **Do not change.**
+`xmpp_server` | The FQDN for Google's XMPP service. **Do not change.**
+`xmpp_port` | The port number for Google's XMPP service. The default value is 443, which should work with any firewall.
+`gcp_xmpp_ping_timeout` | The CUPS Connector pings the XMPP server periodically. An error state is detected when this timeout is exceeded.
+`gcp_xmpp_ping_interval_default` | Interval between XMPP pings.
+`gcp_base_url` | The base URL to access the Google Cloud Print cloud service. **Do not change.**
+`gcp_oauth_client_id` | Identifies the CUPS Connector to the Google Cloud Print cloud service. **Do not change.**
+`gcp_oauth_client_secret` | Goes along with the Client ID. Not actually secret. **Do not change.**
+`gcp_oauth_auth_url` | Google's OAuth2 authentication URL. **Do not change.**
+`gcp_oauth_token_url` | Google's OAuth2 token URL. **Do not change.**
 `gcp_max_concurrent_downloads` | Limits the maximum quantity of job payloads (normally PDF file) to be downloaded at once. If you have a very busy print server, and have a fast Internet connection, then it might make sense to increase this value.
