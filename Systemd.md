@@ -14,7 +14,7 @@ vi /etc/systemd/system/gcp.service
 ```bash
 [Unit]
 Description=Google Cloud Print CUPS Connector
-After=printer.target
+After=printer.target network.target multi-user.target
 
 [Service]
 ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/cups-connector.config.json
