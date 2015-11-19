@@ -29,6 +29,11 @@ Fedora 22:
 sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
+RPM distros like CentOS:
+```sh 
+yum install gcc cups-devel net-snmp-devel avahi-devel git bzr
+```
+
 ### OS X
 
 Install XCode: https://itunes.apple.com/us/app/xcode/id497799835
