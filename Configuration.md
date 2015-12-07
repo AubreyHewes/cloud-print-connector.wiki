@@ -1,5 +1,7 @@
 ## Why?
 
+Good question. You may not need to configure the connector at all. Consider these lists of pros and cons before proceeding:
+
 Running `gcp-cups-connector` without a config file:
 - CUPS printers => GCP printers
 - clients
@@ -14,7 +16,7 @@ Running `gcp-cups-connector` with a config file:
  - Chrome/ChromeOS
  - Android
  - [Windows](https://tools.google.com/dlpage/cloudprintdriver)
- - others that don't support local printing
+ - third-party clients that don't support local printing
 - print, manage sharing, manage print jobs via the Google Cloud Print service
 - reliable Internet connection required
 - good for schools and enterprise
