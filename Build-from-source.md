@@ -8,7 +8,7 @@ We regularly develop and test with Ubuntu 14.04. Release binaries are built with
 
 ```
 $ go version
-go version go1.5.1 linux/arm
+go version go1.5.2 linux/arm
 ```
 
 Install a few dev packages. The connector uses:
@@ -89,15 +89,15 @@ $ ./all.bash
 ```sh
 $ git clone https://go.googlesource.com/go ~/go1.5
 $ cd ~/go1.5/src
-$ git checkout go1.5.1
+$ git checkout go1.5.2
 $ ./all.bash
 ```
 
 ### Configure Go
 ```sh
-$ echo 'export GOPATH=$HOME/go' >> ~/.profile
-$ echo 'PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"' >> ~/.profile
-$ source ~/.profile
+$ echo 'export GOPATH=$HOME/go' >> ~/.bashrc
+$ echo 'PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"' >> ~/.bashrc
+$ source ~/.bashrc
 $ go version
-go version go1.5.1 linux/arm
+go version go1.5.2 linux/arm
 ```
