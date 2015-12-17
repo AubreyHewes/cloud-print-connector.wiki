@@ -50,11 +50,23 @@ Accept the license agreement:
 $ xcodebuild -license
 ```
 
+### Windows
+
+[Install MSYS2.](https://msys2.github.io/) Open the "MinGW-w64 Win64 Shell", and make sure things are up-to-date.
+
+```
+$ pacman -Syu
+```
+
+Restart the MinGW shell. Install some dev packages.
+
+```
+$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config TODO
+```
+
 ### Other operating systems
 
-It should work on any BSD, but no one has tried yet. If you try, let us know with GitHub issue.
-
-The CUPS Connector is incompatible with Windows. Maybe some day.
+It should work on any BSD, but ~10 lines of code need to be adjusted. If you would like to use the connector with a BSD, let us know with GitHub issue.
 
 ## Build
 
