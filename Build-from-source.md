@@ -61,7 +61,7 @@ $ pacman -Syu
 Restart the MinGW shell. Install some dev packages.
 
 ```
-$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config git TODO
+$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config git bzr TODO
 ```
 
 ### Other operating systems
