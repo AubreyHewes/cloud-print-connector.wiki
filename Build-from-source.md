@@ -61,8 +61,10 @@ $ pacman -Syu
 Restart the MinGW shell. Install some dev packages.
 
 ```
-$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config git bzr TODO
+$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc git bzr TODO
 ```
+
+Not sure why, but `go` and `bzr` don't seem to get along. To get around that, you can fetch the necessary code with something like `bzr branch lp:go-xdg $GOPATH/src/launchpad.net/go-xdg/v0`.
 
 ### Other operating systems
 
