@@ -1,3 +1,10 @@
+- [Get Ready](#get-ready)
+  - [Linux](#linux)
+  - [OS X](#os-x)
+  - [Windows](#windows)
+- [Build](#build)
+- [Footnote: Compiling Go](#footnote-compiling-go)
+
 ## Get ready
 
 ### Linux
