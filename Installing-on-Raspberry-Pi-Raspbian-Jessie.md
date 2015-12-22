@@ -89,7 +89,7 @@ sudo mv ~/gcp-cups-connector.config.json /etc/gcp_cups_connector
 ```
 Change the file permissions of the gcp config:
 ```
-sudo chmod 664 /etc/gcp_cups_connector/gcp-cups-connector.config.json
+sudo chmod 660 /etc/gcp_cups_connector/gcp-cups-connector.config.json
 ```
 Change the owner of the gcp config to gcp:
 ```
