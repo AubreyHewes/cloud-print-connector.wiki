@@ -71,9 +71,9 @@ Change the file permissions of the gcp service file:
 ```
 sudo chmod 664 /etc/systemd/system/gcp.service
 ```
-Change the owner of the gcp service file to gcp:
+Change the owner of the gcp service file to root:
 ```
-sudo chown gcp:gcp /etc/systemd/system/gcp.service
+sudo chown root:root /etc/systemd/system/gcp.service
 ```
 Make a gcp config:
 ```
