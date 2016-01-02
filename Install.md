@@ -37,6 +37,11 @@ OpenSUSE 13.2:
 $ sudo zypper install cups-libs libavahi-client3 avahi libsnmp30
 ```
 
+CentOS and friends:
+```sh
+$ sudo yum install cups-libs avahi-libs avahi net-snmp-libs
+```
+
 The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [Build from source](Build-from-source).
 
 ## Run the CUPS Connector
