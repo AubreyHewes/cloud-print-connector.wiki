@@ -36,7 +36,12 @@ Fedora 22:
 sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
-RPM distros like CentOS:
+OpenSUSE 13.2:
+```sh
+sudo zypper install cups-devel net-snmp-devel avahi-devel git bzr
+```
+
+CentOS and friends:
 ```sh 
 yum install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
