@@ -33,17 +33,17 @@ $ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-
 
 Fedora 22:
 ```sh
-sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
 OpenSUSE 13.2:
 ```sh
-sudo zypper install cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo zypper install cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
 CentOS and friends:
 ```sh 
-yum install gcc cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo yum install gcc cups-devel net-snmp-devel avahi-devel git bzr
 ```
 
 ### OS X
