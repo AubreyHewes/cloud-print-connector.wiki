@@ -29,17 +29,17 @@ Before running the connector, make sure that the necessary client libraries are 
 
 If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one-liner will get all dependencies:
 ```
-$ sudo apt-get install libcups2 libavahi-client3 avahi-daemon libsnmp30
+$ sudo apt-get install cups libcups2 libavahi-client3 avahi-daemon libsnmp30
 ```
 
 OpenSUSE 13.2:
 ```sh
-$ sudo zypper install cups-libs libavahi-client3 avahi libsnmp30
+$ sudo zypper install cups cups-libs libavahi-client3 avahi libsnmp30
 ```
 
 CentOS and friends:
 ```sh
-$ sudo yum install cups-libs avahi-libs avahi net-snmp-libs
+$ sudo yum install cups cups-libs avahi-libs avahi net-snmp-libs
 ```
 
 The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [Build from source](Build-from-source).
