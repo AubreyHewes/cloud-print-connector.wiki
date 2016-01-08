@@ -104,5 +104,6 @@ exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-fil
 - And assign myself to the gcp group to read the `/home/gcp/PDF` folder
 ```
 sudo mkhomedir_helper gcp
+sudo chmod -R 776 /home/gcp
 sudo adduser YOURNAME gcp
 ```
