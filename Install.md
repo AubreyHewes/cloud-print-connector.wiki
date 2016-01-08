@@ -82,7 +82,7 @@ sleep 60
 su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 ```
 
-For Ubuntu I found the following method of managing the connector with Upstart
+For **Ubuntu** I found the following method of managing the connector with Upstart
 
 Create a file `/etc/init/gcp.conf`
 
@@ -97,5 +97,4 @@ respawn
 exec /opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
 ```
 
-### Note: 
-I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
+**Note:** I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
