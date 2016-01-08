@@ -87,7 +87,7 @@ For Ubuntu I found the following method of managing the connector with Upstart
 Create a file `/etc/init/gcp.conf`
 
 ```sh
-description "Google cloud Cloud Print deamon to forward requests to CUPS"
+description "Google Cloud Print daemon to forward requests to CUPS"
 author      "LinuxLover <linux@klomp.ca>"
 
 start on (local-filesystem and net-device-up)
@@ -98,4 +98,4 @@ exec /opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_c
 ```
 
 ### Note: 
-I used the Raspberry Pi install page for most of the setup.
+I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
