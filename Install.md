@@ -98,4 +98,11 @@ respawn
 exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json" gcp
 ```
 
-**Note:** I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
+**Note:**
+- I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
+- I had to create a directory for user gcp 
+- And assign myself to the gcp group
+```
+sudo mkhomedir_helper gcp
+sudo adduser YOURNAME gcp
+```
