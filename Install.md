@@ -81,3 +81,21 @@ Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
 sleep 60
 su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 ```
+
+For Ubuntu I found the following method of managing the connector with Upstart
+
+Create a file `/etc/init/gcp.conf`
+
+```sh
+description "Google cloud Cloud Print deamon to forward requests to CUPS"
+author      "LinuxLover <linux@klomp.ca>"
+
+start on (local-filesystem and net-device-up)
+stop on runlevel [!2345]
+
+respawn
+exec /opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
+```
+
+### Note: 
+I used the Raspberry Pi install page for most of the setup.
