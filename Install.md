@@ -82,7 +82,8 @@ sleep 60
 su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 ```
 
-For **Ubuntu** I found the following method of managing the connector with Upstart
+
+For **Ubuntu** I made the following method of managing the connector with Upstart:
 
 Create a file `/etc/init/gcp.conf`
 
