@@ -100,8 +100,8 @@ exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-fil
 
 **Note:**
 - I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
-- I had to create a directory for user gcp 
-- And assign myself to the gcp group
+- And since I have as default a PDF printer, I had to create a directory for user gcp 
+- And assign myself to the gcp group to read the `/home/gcp/PDF` folder
 ```
 sudo mkhomedir_helper gcp
 sudo adduser YOURNAME gcp
