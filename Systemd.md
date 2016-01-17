@@ -14,6 +14,7 @@ vi /etc/systemd/system/gcp.service
 ```bash
 [Unit]
 Description=Google Cloud Print CUPS Connector
+Documentation="https://github.com/google/cups-connector/wiki/Systemd"
 After=printer.target network.target multi-user.target
 
 [Service]
@@ -28,7 +29,7 @@ WantedBy=multi-user.target
 
 Change file permissions
 ```bash
-chmod 755 /etc/systemd/system/gcp.service
+chmod 644 /etc/systemd/system/gcp.service
 ```
 
 To enable Google Cloud Print CUPS Connector service
