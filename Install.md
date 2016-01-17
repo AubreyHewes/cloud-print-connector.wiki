@@ -83,7 +83,7 @@ su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 ```
 
 
-For **Ubuntu** I made the following method of managing the connector with Upstart:
+For **Ubuntu** I made the following method of managing the connector with Upstart (Ubuntu 14 and earlier):
 
 Create a file `/etc/init/gcp.conf`
 
@@ -96,6 +96,23 @@ stop on runlevel [!2345]
 
 respawn
 exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json" gcp
+```
+
+For **Ubuntu** using systemd (Ubuntu 15 and later):
+
+Create a file `/etc/systemd/system/gcp.service`
+
+```ini
+[Unit]
+Description="Google Cloud Print daemon to forward requests to CUPS"
+Documentation="https://github.com/google/cups-connector"
+
+[Service]
+Type=simple
+ExecStart=/opt/gcp_cups_connector/bin/gcp-cups-connector -config-filename /opt/gcp_cups_connector/gcp-cups-connector.config.json
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 **Note:**
