@@ -100,20 +100,7 @@ exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-fil
 
 For **Ubuntu** using systemd (Ubuntu 15 and later):
 
-Create a file `/etc/systemd/system/gcp.service`
-
-```ini
-[Unit]
-Description="Google Cloud Print daemon to forward requests to CUPS"
-Documentation="https://github.com/google/cups-connector"
-
-[Service]
-Type=simple
-ExecStart=/opt/gcp_cups_connector/bin/gcp-cups-connector -config-filename /opt/gcp_cups_connector/gcp-cups-connector.config.json
-
-[Install]
-WantedBy=multi-user.target
-```
+See the [[Systemd]] instructions, recent Ubuntu versions no longer use Upstart.
 
 **Note:**
 - I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
