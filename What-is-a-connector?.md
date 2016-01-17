@@ -20,8 +20,9 @@ This project is the GCP CUPS Connector. It registers the printers on a CUPS serv
 - Makes managing multiple printers very easy.
   - One CUPS server, one CUPS Connector, hundreds of printers.
   - Even if some of your printers are GCP-native, it might make sense to put them behind the CUPS Connector for centralized management.
+  - Print quality from a local CUPS connector may be much higher than that offered by many printers built in native GCP support.
 - It's easier to update software-on-a-computer than firmware-on-a-printer.
-- Provides local printing.
+- *Provides local printing*.
   - Many GCP printers do not or cannot implement all of the GCP features internally, due to CPU and memory constraints. To overcome these limits, these printers hand off local print jobs to the GCP cloud service, which digests the job, then sends a normal cloud print job back to the printer.
   - The CUPS Connector can provide every feature available from both CUPS and the printer driver, so the print job never goes to the cloud. This is important to:
     - sites that have HIPAA compliance requirements
