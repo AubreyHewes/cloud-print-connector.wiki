@@ -77,7 +77,7 @@ sudo chown root:root /etc/systemd/system/gcp.service
 ```
 Make a gcp config:
 ```
-/opt/gcp_cups_connector/gcp-cups-connector-util -init
+/opt/gcp_cups_connector/gcp-cups-connector-util init
 ```
 Make /etc/gcp_cups_connector:
 ```
