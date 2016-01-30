@@ -79,6 +79,34 @@ Make a gcp config:
 ```
 /opt/gcp_cups_connector/gcp-cups-connector-util init
 ```
+Example configuration:
+```
+"Local printing" means that clients print directly to the connector via local subnet,
+and that an Internet connection is neither necessary nor used.
+Enable local printing?
+y
+
+"Cloud printing" means that clients can print from anywhere on the Internet,
+and that printers must be explicitly shared with users.
+Enable cloud printing?
+y
+
+Retain the user OAuth token to enable automatic sharing?
+y
+
+User or group email address to share with:
+xxx@gmail.com
+
+Proxy name for this GCP CUPS Connector:
+MyPrinterName
+
+Visit https://www.google.com/device, and enter this code. I'll wait for you.
+XXXX-XXXX
+Acquired OAuth credentials for robot account
+
+The config file /home/pi/gcp-cups-connector.config.json is ready to rock.
+Keep it somewhere safe, as it contains an OAuth refresh token.
+```
 Make /etc/gcp_cups_connector:
 ```
 sudo mkdir /etc/gcp_cups_connector
