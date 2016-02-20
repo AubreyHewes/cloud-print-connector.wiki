@@ -10,10 +10,10 @@ sudo apt-get install libcups2 libavahi-client3 avahi-daemon
 ```
 Download and extract binaries:
 ```
-wget https://github.com/google/cups-connector/releases/download/2015.10.05/gcp-cups-connector-rpi-jessie-2015.10.05.tar.gz
+wget https://github.com/google/cups-connector/releases/download/2016.01.02/gcp-cups-connector-rpi-jessie-2016.01.02.tar.gz
 ```
 ```
-tar -xzvf gcp-cups-connector-rpi-jessie-2015.10.05.tar.gz
+tar -xzvf gcp-cups-connector-rpi-jessie-2016.01.02.tar.gz
 ```
 Create an unprivileged gcp system user:
 ```
@@ -55,7 +55,7 @@ Description=Google Cloud Print CUPS Connector
 After=printer.target network.target multi-user.target
 
 [Service]
-ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
+ExecStart=/opt/gcp_cups_connector/gcp-cups-connector --config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
 Restart=on-abort
 User=gcp
 Group=gcp
