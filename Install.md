@@ -91,7 +91,7 @@ Create a file `/etc/init/gcp.conf`
 description "Google Cloud Print daemon to forward requests to CUPS"
 author      "LinuxLover <linux@klomp.ca>"
 
-start on (local-filesystem and net-device-up)
+start on (local-filesystems and net-device-up)
 stop on runlevel [!2345]
 
 respawn
