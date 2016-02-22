@@ -6,7 +6,7 @@ Install dependencies:
 sudo apt-get update
 ```
 ```
-sudo apt-get install libcups2 libavahi-client3 avahi-daemon
+sudo apt-get install libcups2 libavahi-client3 avahi-daemon libsnmp30
 ```
 Download and extract binaries:
 ```
