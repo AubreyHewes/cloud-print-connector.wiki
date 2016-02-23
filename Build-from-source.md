@@ -76,8 +76,6 @@ Restart the MinGW shell. Install some dev packages.
 $ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cairo mingw-w64-x86_64-poppler git bzr
 ```
 
-Not sure why, but `go` and `bzr` don't seem to get along. To get around that, you can fetch the necessary code with something like `bzr branch lp:go-xdg $GOPATH/src/launchpad.net/go-xdg/v0`.
-
 ### Other operating systems
 
 It should work on any BSD, but ~10 lines of code need to be adjusted. If you would like to use the connector with a BSD, let us know with GitHub issue.
