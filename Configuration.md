@@ -29,14 +29,14 @@ Run the following command to create a config file called `gcp-cups-connector.con
 $ gcp-cups-connector-util -init
 ```
 
-On Windows, create `gcp-windows-connector.config.json`:
-```sh
-gcp-connector-util.exe init
-```
-
 Newer builds will fail; remove the hyphen:
 ```sh
 $ gcp-cups-connector-util init
+```
+
+On Windows, create `gcp-windows-connector.config.json`:
+```sh
+gcp-connector-util.exe init
 ```
 
 To use the config file, run the connector. The `-config-filename` flag is optional; without it, the connector will look for a file named `gcp-cups-connector.config.json`:
