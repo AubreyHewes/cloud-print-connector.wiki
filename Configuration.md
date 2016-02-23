@@ -2,16 +2,17 @@
 
 Good question. You may not need to configure the connector at all. Consider these lists of pros and cons before proceeding:
 
-Running `gcp-cups-connector` without a config file:
-- CUPS printers => GCP printers
+Running the Connector without a config file:
+- computer printers => GCP printers
 - clients
  - Chrome/ChromeOS
+ - Android
 - print via the local subnet
 - no Internet connection required
 - good for homes and small offices
 
-Running `gcp-cups-connector` with a config file:
-- CUPS printers => GCP printers
+Running the Connector with a config file:
+- computer printers => GCP printers
 - clients
  - Chrome/ChromeOS
  - Android
@@ -28,6 +29,11 @@ Run the following command to create a config file called `gcp-cups-connector.con
 $ gcp-cups-connector-util -init
 ```
 
+On Windows, create `gcp-windows-connector.config.json`:
+```sh
+gcp-connector-util.exe init
+```
+
 Newer builds will fail; remove the hyphen:
 ```sh
 $ gcp-cups-connector-util init
@@ -42,7 +48,7 @@ $ gcp-cups-connector -config-filename gcp-cups-connector.config.json
 
 ### File Format
 
-The CUPS Connector config file is in JSON format, so it looks like this:
+The Connector config file is in JSON format, so it looks like this:
 
 ```
 {
