@@ -86,7 +86,7 @@ It should work on any BSD, but ~10 lines of code need to be adjusted. If you wou
 $ go get github.com/google/cups-connector/...
 ```
 
-You should now have two new binaries: `gcp-cups-connector` and `gcp-cups-connector-util`.
+You should now have two new binaries. Windows: `gcp-windows-connector.exe` and `gcp-connector-util.exe`. Everyone else: `gcp-cups-connector` and `gcp-connector-util`.
 
 ## Footnote: Compiling Go
 
