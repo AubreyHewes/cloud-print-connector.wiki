@@ -78,9 +78,6 @@ option | description
 `prefix_job_id_to_job_title` | Adds the Google Cloud Print job ID to the beginning of the CUPS print job title. This can be useful for debugging.
 `display_name_prefix` | Adds a prefix to the GCP printer name.
 `monitor_socket_filename` | The tool `gcp-cups-connector-util -monitor` uses this socket to query the connector. The default value places this file in `/tmp` but a more traditional location is `/var/spool`.
-`snmp_enable` | Enable SNMP probing to collect extra information from the printer.
-`snmp_community` | The SNMP community value to use.
-`snmp_max_connections` | Maximum quantity of printers to query via SNMP at once.
 `local_printing_enable` | Enable local printing, where the print client communicates directly with the CUPS Connector. "Local printing" is also known as ["Privet" or "GCP 2.0"](https://developers.google.com/cloud-print/docs/privet).
 `cloud_printing_enable` | Enable "cloud" printing, where the print client communicates with the CUPS Connector via the Google Cloud Print cloud service. This is what most people think of when they talk about Google Cloud Print.
 `log_file_name` | Name of the log file.
