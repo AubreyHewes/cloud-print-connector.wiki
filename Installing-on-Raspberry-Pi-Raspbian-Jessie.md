@@ -25,10 +25,10 @@ sudo mkdir /opt/gcp_cups_connector
 ```
 Move the binaries to /opt/gcp_cups_connector:
 ```
-sudo mv ~/cups-connector/gcp-cups-connector /opt/gcp_cups_connector
+sudo mv cups-connector/gcp-cups-connector /opt/gcp_cups_connector
 ```
 ```
-sudo mv ~/cups-connector/gcp-cups-connector-util /opt/gcp_cups_connector
+sudo mv cups-connector/gcp-cups-connector-util /opt/gcp_cups_connector
 ```
 Make sure the binaries are executable:
 ```
@@ -46,7 +46,7 @@ sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector-util
 ```
 Delete unneeded folder:
 ```
-rmdir ~/cups-connector
+rmdir cups-connector
 ```
 Write the systemd gcp service file:
 ```
