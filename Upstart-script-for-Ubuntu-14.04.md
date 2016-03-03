@@ -12,27 +12,27 @@ Create upstart script
     vim /etc/init.d/gcp
 
     #!/bin/sh
-### BEGIN INIT INFO
-# Provides:          gcp
-# Required-Start:    $local_fs $remote_fs $network $syslog $named
-# Required-Stop:     $local_fs $remote_fs $network $syslog $named
-# Default-Start:     2 3 4 5
-# Default-Stop:      0 1 6
-# X-Interactive:     true
-# Short-Description: Start/stop Google Cloud Print CUPS Connector - "https://github.com/google/cups-connector/wiki/Systemd"
-### END INIT INFO
+    ### BEGIN INIT INFO
+    # Provides:          gcp
+    # Required-Start:    $local_fs $remote_fs $network $syslog $named
+    # Required-Stop:     $local_fs $remote_fs $network $syslog $named
+    # Default-Start:     2 3 4 5
+    # Default-Stop:      0 1 6
+    # X-Interactive:     true
+    # Short-Description: Start/stop Google Cloud Print CUPS Connector - "https://github.com/google/cups-    connector/wiki/Systemd"
+    ### END INIT INFO
  
-cmd="/usr/local/bin/gcp-cups-connector -config-filename /etc/gcp_cups_connector/cups-connector.config.json"
-user="gcp"
+    cmd="/usr/local/bin/gcp-cups-connector -config-filename /etc/gcp_cups_connector/cups-connector.config.json"
+    user="gcp"
  
-name=`basename $0`
-pid_file="/var/run/$name.pid"
-stdout_log="/var/log/$name.log"
-stderr_log="/var/log/$name.err"
- 
-get_pid() {
-    cat "$pid_file"
-}
+    name=`basename $0`
+    pid_file="/var/run/$name.pid"
+    stdout_log="/var/log/$name.log"
+    stderr_log="/var/log/$name.err"
+
+    get_pid() {
+        cat "$pid_file"
+    }
  
 is_running() {
     [ -f "$pid_file" ] && ps `get_pid` > /dev/null 2>&1
