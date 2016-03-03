@@ -109,4 +109,16 @@ Create upstart script
         ;;
     esac
  
-exit
+    exit
+
+Change file permissions
+
+    chmod 755 /etc/init.d/gcp
+
+To start Google Cloud Print CUPS Connector service
+
+    /etc/init.d/gcp start
+
+To check the status of the Google Cloud Print CUPS Connector service
+
+    /etc/init.d/gcp status
