@@ -8,7 +8,7 @@ Assuming the following:
 4. cups-connector.config.json is located at /etc/gcp_cups_connector/cups-connector.config.json
 5. gcp user has read rights to /etc/gcp_cups_connector/cups-connector.config.json
 
-Create upstart script
+Create upstart script (from: https://github.com/fhd/init-script-template/blob/master/template by https://github.com/loisaidasam)
 
     vim /etc/init.d/gcp
 
