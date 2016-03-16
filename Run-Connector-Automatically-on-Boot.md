@@ -34,19 +34,19 @@ Install the gcp.service file:
 
 Enable Google Cloud Print CUPS Connector service:
 
-    systemctl enable gcp
+    sudo systemctl enable gcp
 
 Start Google Cloud Print CUPS Connector service:
 
-    systemctl start gcp
+    sudo systemctl start gcp
 
 Check the status of the Google Cloud Print CUPS Connector service:
 
-    systemctl status gcp
+    sudo systemctl status gcp
 
 Stop the Google Cloud Print CUPS Connector service:
 
-    systemctl stop gcp
+    sudo systemctl stop gcp
 
 # Systems using Upstart (including Ubuntu 14 and earlier)
 
