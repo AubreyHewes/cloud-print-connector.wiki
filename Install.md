@@ -66,41 +66,7 @@ Ctrl-C will stop the connector.
 This would be a good time to [create a config file](Configuration), if you need one.
 
 ## Run automatically on boot
-There are many ways to do this. This is a simple method that works well for a Raspberry Pi.
-
-Edit `/etc/rc.local`, add these lines at the end, just before `exit 0`
-
-```sh
-# CUPS Connector:
-#   sleep:                                      hack to wait for the network interface to come up
-#   su ... pi:                                  run as user "pi"
-#   --login:                                    environment similar to "pi" instead of "root"
-#   --command:                                  run this thing
-#   /home/pi/cups-connector/gcp-cups-connector: thing to run
-#   &:                                          run the command "in the background"
-sleep 60
-su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
-```
-
-
-For **Ubuntu** I made the following method of managing the connector with Upstart (Ubuntu 14 and earlier):
-
-Create a file `/etc/init/gcp.conf`
-
-```sh
-description "Google Cloud Print daemon to forward requests to CUPS"
-author      "LinuxLover <linux@klomp.ca>"
-
-start on (local-filesystems and net-device-up)
-stop on runlevel [!2345]
-
-respawn
-exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json" gcp
-```
-
-For **Ubuntu** using systemd (Ubuntu 15 and later):
-
-See the [[Systemd]] instructions, recent Ubuntu versions no longer use Upstart.
+See the [[Run Connector Automatically on Boot]] instructions.
 
 **Note:**
 - I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
