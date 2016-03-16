@@ -48,33 +48,6 @@ Delete unneeded folder:
 ```
 rmdir cups-connector
 ```
-Write the systemd gcp service file:
-```
-printf '[Unit]
-Description=Google Cloud Print CUPS Connector
-After=printer.target network.target multi-user.target
-
-[Service]
-ExecStart=/opt/gcp_cups_connector/gcp-cups-connector --config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
-Restart=on-abort
-User=gcp
-Group=gcp
-
-[Install]
-WantedBy=multi-user.target' > gcp.service
-```
-Move the gcp service file to /etc/systemd/system:
-```
-sudo mv ~/gcp.service /etc/systemd/system
-```
-Change the file permissions of the gcp service file:
-```
-sudo chmod 664 /etc/systemd/system/gcp.service
-```
-Change the owner of the gcp service file to root:
-```
-sudo chown root:root /etc/systemd/system/gcp.service
-```
 Make a gcp config:
 ```
 /opt/gcp_cups_connector/gcp-cups-connector-util init
@@ -123,8 +96,6 @@ Change the owner of the gcp config to gcp:
 ```
 sudo chown gcp:gcp /etc/gcp_cups_connector/gcp-cups-connector.config.json
 ```
-Enable the gcp systemd service:
-```
-sudo systemctl enable gcp
-```
-Reboot your Raspberry Pi and enjoy!!!
+
+If you want the connector to start automatically on boot, see [[Run Connector Automatically on Boot]], then
+reboot your Raspberry Pi and enjoy!!!
