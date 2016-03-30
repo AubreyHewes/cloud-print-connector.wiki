@@ -17,7 +17,7 @@ Documentation="https://github.com/google/cups-connector/wiki/Systemd"
 After=printer.target network.target multi-user.target
 
 [Service]
-ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/cups-connector.config.json
+ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
 Restart=on-abort
 User=gcp
 Group=gcp
