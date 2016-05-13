@@ -1,9 +1,9 @@
 ## Driverless printing
-Most print systems require specific drivers for each printer. Finding drivers can be a chore, and one driver doesn't work for all operating systems. Google Cloud Print can described concisely as "driverless printing".
+Most print systems require specific drivers for each printer. Finding drivers can be a chore, and one driver doesn't work for all operating systems. Google Cloud Print can be described concisely as "driverless printing".
 - GCP printers describe themselves with JSON-encoded data structures.
 - Clients submit print jobs with JSON-encoded data structures; payloads are PDF, Postscript or PWG Raster.
 
-Printers and clients can communicate two different ways, each with pros and cons.
+Printers and clients can communicate in two different ways, each with pros and cons.
 
 ## Cloud
 Printers that communicate via the GCP backend service require an Internet connection to function:
