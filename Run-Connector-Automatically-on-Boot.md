@@ -49,6 +49,18 @@ Stop the Google Cloud Print CUPS Connector service:
     sudo systemctl stop gcp
 
 # Systems using Upstart (including Ubuntu 14 and earlier)
+Create an unprivileged gcp system user:
+
+    sudo useradd -s /usr/sbin/nologin -r -M gcp
+
+Change the owner of the binaries to gcp:
+
+    sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector
+    sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector-util
+
+Change the owner of the gcp config to gcp:
+
+    sudo chown gcp:gcp /etc/gcp_cups_connector/gcp-cups-connector.config.json
 
 Create a file `/etc/init/gcp.conf` with the following contents:
 
@@ -56,7 +68,7 @@ Create a file `/etc/init/gcp.conf` with the following contents:
 description "Google Cloud Print daemon to forward requests to CUPS"
 author      "LinuxLover <linux@klomp.ca>"
 
-start on (local-filesystems and net-device-up)
+start on (local-filesystems and net-device-up and started cups)
 stop on runlevel [!2345]
 
 respawn
