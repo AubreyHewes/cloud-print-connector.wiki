@@ -14,7 +14,8 @@ Create a `gcp.service` file with the following contents:
 [Unit]
 Description=Google Cloud Print Connector
 Documentation="https://github.com/google/cups-connector"
-After=printer.target network.target multi-user.target
+After=printer.target network-online.target
+Wants=network-online.target
 
 [Service]
 ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
