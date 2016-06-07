@@ -1,4 +1,4 @@
-Here's an upstart script for gcp.
+Here's an init script for gcp.
 
 Assuming the following:
 
