@@ -1,4 +1,4 @@
-# Systems using Systemd (including Ubuntu 15 and later)
+# Systems using Systemd (including Ubuntu 15 and later, and Raspbian)
 
 It is assumed that:
 
