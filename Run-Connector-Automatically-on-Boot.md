@@ -12,13 +12,13 @@ Create a `gcp.service` file with the following contents:
 
 ```sh
 [Unit]
-Description=Google Cloud Print CUPS Connector
-Documentation="https://github.com/google/cups-connector/wiki/Systemd"
+Description=Google Cloud Print Connector
+Documentation="https://github.com/google/cups-connector"
 After=printer.target network.target multi-user.target
 
 [Service]
 ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
-Restart=on-abort
+Restart=on-failure
 User=gcp
 Group=gcp
 
