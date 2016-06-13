@@ -83,7 +83,7 @@ It should work on any BSD, but ~10 lines of code need to be adjusted. If you wou
 ## Build
 
 ```
-$ go get github.com/google/cups-connector/...
+$ go get github.com/google/cloud-print-connector/...
 ```
 
 You should now have two new binaries. Windows: `gcp-windows-connector.exe` and `gcp-connector-util.exe`. Everyone else: `gcp-cups-connector` and `gcp-connector-util`.
