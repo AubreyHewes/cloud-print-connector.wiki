@@ -64,17 +64,15 @@ $ xcodebuild -license
 
 ### Windows
 
-[Install MSYS2.](https://msys2.github.io/) Open the "MinGW-w64 Win64 Shell", and make sure things are up-to-date.
+[Install MSYS2.](https://msys2.github.io/) Follow the directions to the end to ensure a fully up-to-date MSYS2 installation.
 
-```
-$ pacman -Syu
-```
-
-Restart the MinGW shell. Install some dev packages.
+Install some dev packages.
 
 ```
 $ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cairo mingw-w64-x86_64-poppler git bzr
 ```
+
+Then open the "MinGW-w64 Win64 Shell" and follow the Build instructions below.
 
 ### Other operating systems
 
