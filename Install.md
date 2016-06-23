@@ -4,24 +4,10 @@ These instructions will result in sharing all printers on your CUPS server with 
 
 If you need to share the printers with Google Cloud Print clients on Android, iOS, or Windows, or if you need to share the printers with clients not on the local subnet, then visit [Configuration](Configuration) after completing these steps.
 
-## Get the binaries
+## Binaries
 
-Visit https://github.com/google/cups-connector/releases/latest to download binaries for your platform.
-Note: There is a dependency on Openssl 1.0.0 for the binary builds.  Not all distros ship with Openssl 1.0.0
-
-If binaries aren't available for your platform, then visit [Build from source](Build-from-source).
-
-Extract the .tar.gz file you downloaded. You'll find two binary executables:
-
-- `gcp-cups-connector`
- - shares CUPS printers
- - processes print jobs
- - runs for long periods of time
-- `gcp-cups-connector-util`
- - create a new config file
- - upgrade a config file after a release
- - delete all printers
- - collect monitoring values
+We currently don't have any binaries available for download. See [issue #265](/google/cloud-print-connector/issues/265).
+For now, visit [Build from source](Build-from-source).
 
 ## Prepare the platform
 
@@ -41,9 +27,6 @@ CentOS and friends:
 ```sh
 $ sudo yum install cups cups-libs avahi-libs avahi net-snmp-libs
 ```
-
-The binaries don't work on Fedora currently, due to a difference in the name of `libcrypto.so`. You can still [Build from source](Build-from-source).
-
 ## Run the CUPS Connector
 
 You will also need a running CUPS server. The standard CUPS client configuration applies:
