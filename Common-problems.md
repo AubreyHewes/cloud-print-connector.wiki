@@ -42,7 +42,3 @@ disable-publishing=no
 disable-user-service-publishing=no
 ...
 ```
-
-## Build
-
-## Config
