@@ -1,20 +1,8 @@
 These instructions assume you already have a working CUPS server running on your Raspberry Pi.
 If not this howto may help you. https://samhobbs.co.uk/2014/07/raspberry-pi-print-scanner-server
 
-Install dependencies:
-```
-sudo apt-get update
-```
-```
-sudo apt-get install libcups2 libavahi-client3 avahi-daemon libsnmp30
-```
-Download and extract binaries:
-```
-wget https://github.com/google/cups-connector/releases/download/2016.01.02/gcp-cups-connector-rpi-jessie-2016.01.02.tar.gz
-```
-```
-tar -xzvf gcp-cups-connector-rpi-jessie-2016.01.02.tar.gz
-```
+First, [[build from source]].
+
 Create an unprivileged gcp system user:
 ```
 sudo useradd -s /usr/sbin/nologin -r -M gcp
