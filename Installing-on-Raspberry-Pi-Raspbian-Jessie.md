@@ -13,10 +13,10 @@ sudo mkdir /opt/gcp_cups_connector
 ```
 Move the binaries to /opt/gcp_cups_connector:
 ```
-sudo mv cups-connector/gcp-cups-connector /opt/gcp_cups_connector
+sudo mv ~/go/bin/gcp-cups-connector /opt/gcp_cups_connector
 ```
 ```
-sudo mv cups-connector/gcp-connector-util /opt/gcp_cups_connector
+sudo mv ~/go/bin/gcp-connector-util /opt/gcp_cups_connector
 ```
 Make sure the binaries are executable:
 ```
