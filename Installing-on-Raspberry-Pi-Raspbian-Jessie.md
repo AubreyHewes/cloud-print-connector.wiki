@@ -32,9 +32,9 @@ sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector
 ```
 sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-connector-util
 ```
-Delete unneeded folder:
+Delete unneeded binaries:
 ```
-rmdir cups-connector
+rm -f ~/go/bin/gcp*
 ```
 Make a gcp config:
 ```
