@@ -26,12 +26,12 @@ Running the Connector with a config file:
 
 Run the following command to create a config file called `gcp-cups-connector.config.json`:
 ```sh
-$ gcp-cups-connector-util -init
+$ gcp-connector-util -init
 ```
 
 Newer builds will fail; remove the hyphen:
 ```sh
-$ gcp-cups-connector-util init
+$ gcp-connector-util init
 ```
 
 On Windows, create `gcp-windows-connector.config.json`:
