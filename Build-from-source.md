@@ -9,9 +9,9 @@
 
 ### Linux
 
-We regularly develop and test with Ubuntu 14.04. Release binaries are built with Debian 7 and Raspbian 7.
+We regularly develop and test with Ubuntu 14.04.
 
-[Install Go](https://golang.org/doc/install). Don't use your distribution's package because it's either out of date, or will be soon. In particular, Go >= 1.4 is required to build. To check what version of Go you have:
+[Install Go](https://golang.org/doc/install). You can first try using your distribution's package, but it may not be recent enough to build the Cloud Print Connector. To check what version of Go you have:
 
 ```
 $ go version
