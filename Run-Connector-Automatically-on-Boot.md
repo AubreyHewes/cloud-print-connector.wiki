@@ -2,52 +2,49 @@
 
 It is assumed that:
 
-1. system user/group "gcp" exists
-2. gcp-cups-connector is located at /opt/gcp_cups_connector/gcp-cups-connector
-3. gcp user has execute rights to /opt/gcp_cups_connector/gcp-cups-connector
-4. cups-connector.config.json is located at /etc/gcp_cups_connector/cups-connector.config.json
-5. gcp user has read rights to /etc/gcp_cups_connector/cups-connector.config.json
+1. system user/group "cloud-print-connector" exists
+2. gcp-cups-connector is located at /opt/cloud-print-connector/gcp-cups-connector
+3. cloud-print-connector user has execute rights to /opt/cloud-print-connector/gcp-cups-connector
+4. gcp-cups-connector.config.json is located at /opt/cloud-print-connector/gcp-cups-connector.config.json
+5. cloud-print-connector user has read rights to /opt/cloud-print-connector/gcp-cups-connector.config.json
 
-Create a `gcp.service` file with the following contents:
+Create a `cloud-print-connector.service` file with the following contents:
 
 ```sh
 [Unit]
 Description=Google Cloud Print Connector
-Documentation="https://github.com/google/cups-connector"
+Documentation="https://github.com/google/cloud-print-connector"
 After=cups.service avahi-daemon.service network-online.target
 Wants=cups.service avahi-daemon.service network-online.target
 
 [Service]
-ExecStart=/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json
+ExecStart=/opt/cloud-print-connector/gcp-cups-connector -config-filename /opt/cloud-print-connector/gcp-cups-connector.config.json
 Restart=on-failure
-User=gcp
-Group=gcp
+User=cloud-print-connector
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-Install the gcp.service file:
+Install the cloud-print-connector.service file:
 
-    sudo chown root:root gcp.service
-    sudo chmod 664 gcp.service
-    sudo mv gcp.service /etc/systemd/system/
+    sudo install -o root -m 0664 cloud-print-connector.service /etc/systemd/system
 
 Enable Google Cloud Print CUPS Connector service:
 
-    sudo systemctl enable gcp
+    sudo systemctl enable cloud-print-connector.service
 
 Start Google Cloud Print CUPS Connector service:
 
-    sudo systemctl start gcp
+    sudo systemctl start cloud-print-connector.service
 
 Check the status of the Google Cloud Print CUPS Connector service:
 
-    sudo systemctl status gcp
+    sudo systemctl status cloud-print-connector.service
 
 Stop the Google Cloud Print CUPS Connector service:
 
-    sudo systemctl stop gcp
+    sudo systemctl stop cloud-print-connector.service
 
 # Systems using Upstart (including Ubuntu 14 and earlier)
 Create an unprivileged gcp system user:
