@@ -8,25 +8,7 @@ It is assumed that:
 4. `gcp-cups-connector.config.json` is located at `/opt/cloud-print-connector/gcp-cups-connector.config.json`
 5. `cloud-print-connector` user has read rights to `/opt/cloud-print-connector/gcp-cups-connector.config.json`
 
-Create a `cloud-print-connector.service` file with the following contents:
-
-```sh
-[Unit]
-Description=Google Cloud Print Connector
-Documentation="https://github.com/google/cloud-print-connector"
-After=cups.service avahi-daemon.service network-online.target
-Wants=cups.service avahi-daemon.service network-online.target
-
-[Service]
-ExecStart=/opt/cloud-print-connector/gcp-cups-connector -config-filename /opt/cloud-print-connector/gcp-cups-connector.config.json
-Restart=on-failure
-User=cloud-print-connector
-
-[Install]
-WantedBy=multi-user.target
-```
-
-Install the cloud-print-connector.service file:
+Start with the [example systemd service file](https://github.com/google/cloud-print-connector/blob/master/systemd/cloud-print-connector.service) and install it:
 
     sudo install -o root -m 0664 cloud-print-connector.service /etc/systemd/system
 
