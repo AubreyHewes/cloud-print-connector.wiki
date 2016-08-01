@@ -5,32 +5,32 @@ First, [[build from source]].
 
 Create an unprivileged gcp system user:
 ```
-sudo useradd -s /usr/sbin/nologin -r -M gcp
+sudo useradd -s /usr/sbin/nologin -r -M cloud-print-connector
 ```
-Create /opt/gcp_cups_connector:
+Create /opt/cloud-print-connector:
 ```
-sudo mkdir /opt/gcp_cups_connector
+sudo mkdir /opt/cloud-print-connector
 ```
-Move the binaries to /opt/gcp_cups_connector:
+Move the binaries to /opt/cloud-print-connector:
 ```
-sudo mv ~/go/bin/gcp-cups-connector /opt/gcp_cups_connector
+sudo mv ~/go/bin/gcp-cups-connector /opt/cloud-print-connector
 ```
 ```
-sudo mv ~/go/bin/gcp-connector-util /opt/gcp_cups_connector
+sudo mv ~/go/bin/gcp-connector-util /opt/cloud-print-connector
 ```
 Make sure the binaries are executable:
 ```
-sudo chmod 755 /opt/gcp_cups_connector/gcp-cups-connector
+sudo chmod 755 /opt/cloud-print-connector/gcp-cups-connector
 ```
 ```
-sudo chmod 755 /opt/gcp_cups_connector/gcp-connector-util
+sudo chmod 755 /opt/cloud-print-connector/gcp-connector-util
 ```
 Change the owner of the binaries to gcp:
 ```
-sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector
+sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector
 ```
 ```
-sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-connector-util
+sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-connector-util
 ```
 Delete unneeded binaries:
 ```
@@ -38,7 +38,7 @@ rm -f ~/go/bin/gcp*
 ```
 Make a gcp config:
 ```
-/opt/gcp_cups_connector/gcp-connector-util init
+/opt/cloud-print-connector/gcp-connector-util init
 ```
 Example configuration:
 ```
@@ -68,21 +68,17 @@ Acquired OAuth credentials for robot account
 The config file /home/pi/gcp-cups-connector.config.json is ready to rock.
 Keep it somewhere safe, as it contains an OAuth refresh token.
 ```
-Make /etc/gcp_cups_connector:
+Move the gcp config to /opt/cloud-print-connector/:
 ```
-sudo mkdir /etc/gcp_cups_connector
-```
-Move the gcp config to /etc/gcp_cups_connector:
-```
-sudo mv ~/gcp-cups-connector.config.json /etc/gcp_cups_connector
+sudo mv ~/gcp-cups-connector.config.json /opt/cloud-print-connector/
 ```
 Change the file permissions of the gcp config:
 ```
-sudo chmod 660 /etc/gcp_cups_connector/gcp-cups-connector.config.json
+sudo chmod 660 /opt/cloud-print-connector/gcp-cups-connector.config.json
 ```
 Change the owner of the gcp config to gcp:
 ```
-sudo chown gcp:gcp /etc/gcp_cups_connector/gcp-cups-connector.config.json
+sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector.config.json
 ```
 
 If you want the connector to start automatically on boot, see [[Run Connector Automatically on Boot]], then
