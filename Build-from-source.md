@@ -21,29 +21,28 @@ go version go1.5.2 linux/arm
 Install a few dev packages. The connector uses:
 - build tools to interface with C libraries [via cgo](https://golang.org/cmd/cgo/)
 - [CUPS](http://www.cups.org/) to, you know, print
-- [Net-SNMP](http://www.net-snmp.org/) to collect extra status info directly from printers
 - [Avahi](http://avahi.org/) to announce it's presence via mDNS/DNS-SD
 - [Git](https://git-scm.com/) to clone Git repositories containing Go libraries and the CUPS Connector
 - [Bazaar](http://bazaar.canonical.com/) to clone Bazaar repositories containing Go libraries
 
 If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one-liner will get all dependencies:
 ```
-$ sudo apt-get install build-essential libcups2-dev libsnmp-dev libavahi-client-dev git bzr
+$ sudo apt-get install build-essential libcups2-dev libavahi-client-dev git bzr
 ```
 
 Fedora 22:
 ```sh
-$ sudo dnf install gcc cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo dnf install gcc cups-devel avahi-devel git bzr
 ```
 
 OpenSUSE 13.2:
 ```sh
-$ sudo zypper install cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo zypper install cups-devel avahi-devel git bzr
 ```
 
 CentOS and friends:
 ```sh 
-$ sudo yum install gcc cups-devel net-snmp-devel avahi-devel git bzr
+$ sudo yum install gcc cups-devel avahi-devel git bzr
 ```
 
 ### OS X
