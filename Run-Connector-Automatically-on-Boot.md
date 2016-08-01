@@ -2,11 +2,11 @@
 
 It is assumed that:
 
-1. system user/group `gcp` exists
-2. `gcp-cups-connector` is located at `/opt/gcp_cups_connector/gcp-cups-connector`
-3. `gcp` user has execute rights to `/opt/gcp_cups_connector/gcp-cups-connector`
-4. `gcp-cups-connector.config.json` is located at `/etc/gcp_cups_connector/gcp-cups-connector.config.json`
-5. `gcp` user has read rights to `/etc/gcp_cups_connector/gcp-cups-connector.config.json`
+1. system user/group `cloud-print-connector` exists
+2. `gcp-cups-connector` is located at `/opt/cloud-print-connector/gcp-cups-connector`
+3. `gcp` user has execute rights to `/opt/cloud-print-connector/gcp-cups-connector`
+4. `gcp-cups-connector.config.json` is located at `/opt/cloud-print-connector/gcp-cups-connector.config.json`
+5. `cloud-print-connector` user has read rights to `/opt/cloud-print-connector/gcp-cups-connector.config.json`
 
 Start with the [example systemd service file](https://github.com/google/cloud-print-connector/blob/master/systemd/cloud-print-connector.service) and install it:
 
@@ -29,18 +29,18 @@ Stop the Google Cloud Print CUPS Connector service:
     sudo systemctl stop cloud-print-connector.service
 
 # Systems using Upstart (including Ubuntu 14 and earlier)
-Create an unprivileged gcp system user:
+Create an unprivileged `cloud-print-connector` system user:
 
-    sudo useradd -s /usr/sbin/nologin -r -M gcp
+    sudo useradd -s /usr/sbin/nologin -r -M cloud-print-connector
 
 Change the owner of the binaries to gcp:
 
-    sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector
-    sudo chown gcp:gcp /opt/gcp_cups_connector/gcp-cups-connector-util
+    sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector
+    sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector-util
 
-Change the owner of the gcp config to gcp:
+Change the owner of the gcp config to cloud-print-connector:
 
-    sudo chown gcp:gcp /etc/gcp_cups_connector/gcp-cups-connector.config.json
+    sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector.config.json
 
 Create a file `/etc/init/gcp.conf` with the following contents:
 
@@ -52,7 +52,7 @@ start on (local-filesystems and net-device-up and started cups)
 stop on runlevel [!2345]
 
 respawn
-exec su -l -s /bin/sh -c "/opt/gcp_cups_connector/gcp-cups-connector -config-filename /etc/gcp_cups_connector/gcp-cups-connector.config.json" gcp
+exec su -l -s /bin/sh -c "/opt/cloud-print-connector/gcp-cups-connector -config-filename /opt/cloud-print-connector/gcp-cups-connector.config.json" gcp
 ```
 
 # Other Systems
