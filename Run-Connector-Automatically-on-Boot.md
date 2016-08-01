@@ -2,11 +2,11 @@
 
 It is assumed that:
 
-1. system user/group `cloud-print-connector` exists
-2. `gcp-cups-connector` is located at `/opt/cloud-print-connector/gcp-cups-connector`
-3. `cloud-print-connector` user has execute rights to `/opt/cloud-print-connector/gcp-cups-connector`
-4. `gcp-cups-connector.config.json` is located at `/opt/cloud-print-connector/gcp-cups-connector.config.json`
-5. `cloud-print-connector` user has read rights to `/opt/cloud-print-connector/gcp-cups-connector.config.json`
+1. system user/group `gcp` exists
+2. `gcp-cups-connector` is located at `/opt/gcp_cups_connector/gcp-cups-connector`
+3. `gcp` user has execute rights to `/opt/gcp_cups_connector/gcp-cups-connector`
+4. `gcp-cups-connector.config.json` is located at `/etc/gcp_cups_connector/gcp-cups-connector.config.json`
+5. `gcp` user has read rights to `/etc/gcp_cups_connector/gcp-cups-connector.config.json`
 
 Start with the [example systemd service file](https://github.com/google/cloud-print-connector/blob/master/systemd/cloud-print-connector.service) and install it:
 
