@@ -71,6 +71,7 @@ option | description
 `cups_job_queue_size` | Limits the quantity of jobs queued in the CUPS server. Excess jobs wait in the connector queue.
 `cups_printer_poll_interval` | The interval between checking the CUPS server for printer changes (state, PPD). When the connector is on the same host as the CUPS server, this value can safely be very small, say `10s`, to keep printer state updated in the Google Cloud Print cloud service.
 `cups_printer_attributes` | CUPS printer attributes are converted to CDD tags. This can be used to remotely monitor a CUPS printer attribute via Google Cloud Print. The default list of attributes are required for the CUPS Connector to function properly.
+`cups_vendor_ppd_options` | CUPS PPD options to enable, listed by PPD MainKeyword. By default, the connector looks for options that are common. To enable all PPD options, simply list "all" instead of each MainKeyword (be careful, some printers dozens of PPD options that don't translate well).
 `cups_job_full_username` | Whether to use the full username (joe@example.com instead of joe) to create CUPS jobs.
 `cups_ignore_raw_printers` | Raw printers are ignored by default; change that here.
 `cups_ignore_class_printers` | Classes are ignored by default.
