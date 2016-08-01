@@ -11,7 +11,7 @@
 
 We regularly develop and test with Ubuntu 14.04.
 
-[Install Go](https://golang.org/doc/install). You can first try using your distribution's package, but it may not be recent enough to build the Cloud Print Connector. To check what version of Go you have:
+[Install Go](https://golang.org/doc/install). You can first try using your distribution's package, but you need version 1.5.2 or newer, so the distribution's package may not be recent enough to build the Cloud Print Connector.  To check what version of Go you have:
 
 ```
 $ go version
@@ -21,7 +21,7 @@ go version go1.5.2 linux/arm
 Install a few dev packages. The connector uses:
 - build tools to interface with C libraries [via cgo](https://golang.org/cmd/cgo/)
 - [CUPS](http://www.cups.org/) to, you know, print
-- [Avahi](http://avahi.org/) to announce it's presence via mDNS/DNS-SD
+- [Avahi](http://avahi.org/) to announce its presence via mDNS/DNS-SD
 - [Git](https://git-scm.com/) to clone Git repositories containing Go libraries and the CUPS Connector
 - [Bazaar](http://bazaar.canonical.com/) to clone Bazaar repositories containing Go libraries
 
