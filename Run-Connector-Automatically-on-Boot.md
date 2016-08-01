@@ -4,7 +4,7 @@ It is assumed that:
 
 1. system user/group `cloud-print-connector` exists
 2. `gcp-cups-connector` is located at `/opt/cloud-print-connector/gcp-cups-connector`
-3. `gcp` user has execute rights to `/opt/cloud-print-connector/gcp-cups-connector`
+3. `cloud-print-connector` user has execute rights to `/opt/cloud-print-connector/gcp-cups-connector`
 4. `gcp-cups-connector.config.json` is located at `/opt/cloud-print-connector/gcp-cups-connector.config.json`
 5. `cloud-print-connector` user has read rights to `/opt/cloud-print-connector/gcp-cups-connector.config.json`
 
