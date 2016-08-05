@@ -78,6 +78,8 @@ option | description
 `copy_printer_info_to_display_name` | Use the CUPS `printer-info` printer attribute as the Google Cloud Print display name. Otherwise, the `printer-name` attribute is used.
 `prefix_job_id_to_job_title` | Adds the Google Cloud Print job ID to the beginning of the CUPS print job title. This can be useful for debugging.
 `display_name_prefix` | Adds a prefix to the GCP printer name.
+`printer_blacklist` | Names of printers to not share with GCP.
+`printer_whitelist` | Names of printers to only share with GCP. If empty or absent, then all printers discovered, minus those named in `printer_blacklist` are shared.
 `monitor_socket_filename` | The tool `gcp-cups-connector-util -monitor` uses this socket to query the connector. The default value places this file in `/tmp` but a more traditional location is `/var/spool`.
 `local_printing_enable` | Enable local printing, where the print client communicates directly with the CUPS Connector. "Local printing" is also known as ["Privet" or "GCP 2.0"](https://developers.google.com/cloud-print/docs/privet).
 `cloud_printing_enable` | Enable "cloud" printing, where the print client communicates with the CUPS Connector via the Google Cloud Print cloud service. This is what most people think of when they talk about Google Cloud Print.
