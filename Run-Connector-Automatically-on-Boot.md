@@ -36,7 +36,7 @@ Create an unprivileged `cloud-print-connector` system user:
 Change the owner of the binaries to gcp:
 
     sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector
-    sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector-util
+    sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-connector-util
 
 Change the owner of the gcp config to cloud-print-connector:
 
