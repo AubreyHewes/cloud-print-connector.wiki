@@ -52,7 +52,7 @@ start on (local-filesystems and net-device-up and started cups)
 stop on runlevel [!2345]
 
 respawn
-exec su -l -s /bin/sh -c "/opt/cloud-print-connector/gcp-cups-connector -config-filename /opt/cloud-print-connector/gcp-cups-connector.config.json" gcp
+exec su -l -s /bin/sh -c "/opt/cloud-print-connector/gcp-cups-connector -config-filename /opt/cloud-print-connector/gcp-cups-connector.config.json" cloud-print-connector
 ```
 
 # Other Systems
