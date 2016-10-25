@@ -30,17 +30,19 @@ If your distro is based on Debian (Ubuntu, Raspbian, Mint, others) then this one
 $ sudo apt-get install build-essential libcups2-dev libavahi-client-dev git bzr
 ```
 
-Fedora 22:
+#### Fedora 22
 ```sh
 $ sudo dnf install gcc cups-devel avahi-devel git bzr
 ```
 
-OpenSUSE 13.2:
+Note that building on Fedora might be broken, see https://bugzilla.redhat.com/show_bug.cgi?id=1038683 for more details.
+
+#### OpenSUSE 13.2
 ```sh
 $ sudo zypper install cups-devel avahi-devel git bzr
 ```
 
-CentOS and friends:
+#### CentOS and friends
 ```sh 
 $ sudo yum install gcc cups-devel avahi-devel git bzr
 ```
