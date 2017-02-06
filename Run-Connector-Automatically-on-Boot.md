@@ -10,6 +10,8 @@ It is assumed that:
 
 Start with the [example systemd service file](https://github.com/google/cloud-print-connector/blob/master/systemd/cloud-print-connector.service) and install it:
 
+    sudo wget https://raw.githubusercontent.com/google/cloud-print-connector/master/systemd/cloud-print-connector.service
+
     sudo install -o root -m 0664 cloud-print-connector.service /etc/systemd/system
 
 Enable Google Cloud Print CUPS Connector service:
