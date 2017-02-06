@@ -38,7 +38,7 @@ rm -f ~/go/bin/gcp*
 ```
 Make a gcp config:
 ```
-/opt/cloud-print-connector/gcp-connector-util init
+sudo /opt/cloud-print-connector/gcp-connector-util init
 ```
 Example configuration:
 ```
