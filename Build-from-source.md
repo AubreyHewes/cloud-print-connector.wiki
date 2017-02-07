@@ -118,7 +118,7 @@ $ ./all.bash
 
 ### Configure Go
 ```sh
-$ echo 'export GOPATH=$HOME/go1.5' >> ~/.bashrc
+$ echo 'export GOPATH=$HOME/go' >> ~/.bashrc
 $ echo 'PATH="$PATH:$HOME/go1.5/bin:$GOPATH/bin"' >> ~/.bashrc
 $ source ~/.bashrc
 $ go version
