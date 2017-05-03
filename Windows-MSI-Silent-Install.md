@@ -40,4 +40,4 @@ The new connector creates and utilizes a special "robot" account for each connec
     ```
     Replace `1/9dabLHkA3vL_OPly_gkpjtqEV-uaHtxnUeNhQl5BQHs` with your own user refresh token value from step 2. 
 
-This will automate the MSI installation. Be aware that anyone with access to the `gcp-user-refresh-token` value will have access to all printers and print job data sent to printers owned by the Google user. For this reason we recommend protecting the refresh token and keeping it off the connector installations using [method A](#method-a-most-secure).
+This will automate the MSI installation. Be aware that anyone with access to the `gcp-user-refresh-token` value will have access to all printers and print job data sent to printers owned by the Google user. For this reason we recommend protecting the user refresh token and keeping it off the connector installations using [method A](#method-a-most-secure).
