@@ -3,12 +3,12 @@
 A Google Cloud Print connector allows GCP clients to print to a printer that is not GCP-enabled. Some examples:
 
 - Software
- - [Chrome GCP Connector](https://support.google.com/chrome/answer/1069693)
- - [GCP Service for Windows](https://support.google.com/a/answer/3179170)
- - [Google Cloud Print Connector for Windows/CUPS](https://github.com/google/cups-connector) (this project)
+  - [Chrome GCP Connector](https://support.google.com/chrome/answer/1069693)
+  - [GCP Service for Windows](https://support.google.com/a/answer/3179170)
+  - [Google Cloud Print Connector for Windows/CUPS](https://github.com/google/cups-connector) (this project)
 - Hardware
- - Lantronix [xPrintServer - Cloud Print Edition](http://www.lantronix.com/products/xprintserver-cloud-print/)
- - Lantronix [xPrintServer - Office](http://www.lantronix.com/products/xprintserver-office/)
+  - Lantronix [xPrintServer - Cloud Print Edition](http://www.lantronix.com/products/xprintserver-cloud-print/)
+  - Lantronix [xPrintServer - Office](http://www.lantronix.com/products/xprintserver-office/)
 
 ## The Google Cloud Print Connector
 
