@@ -49,7 +49,7 @@ Ctrl-C will stop the connector.
 This would be a good time to [create a config file](Configuration), if you need one.
 
 ## Run automatically on boot
-See the [[Run Connector Automatically on Boot]] instructions.
+See the [[(Linux) Run Connector Automatically on Boot]] instructions.
 
 **Note:**
 - I used the [Installing-on-Raspberry-Pi](https://github.com/google/cups-connector/wiki/Installing-on-Raspberry-Pi-Raspbian-Jessie) page for most of the setup.
