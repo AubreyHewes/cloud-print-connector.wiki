@@ -81,5 +81,5 @@ Change the owner of the gcp config to gcp:
 sudo chown cloud-print-connector:cloud-print-connector /opt/cloud-print-connector/gcp-cups-connector.config.json
 ```
 
-If you want the connector to start automatically on boot, see [[Run Connector Automatically on Boot]], then
+If you want the connector to start automatically on boot, see [[(Linux) Run Connector Automatically on Boot]], then
 reboot your Raspberry Pi and enjoy!!!
