@@ -42,3 +42,6 @@ disable-publishing=no
 disable-user-service-publishing=no
 ...
 ```
+
+### Printers are already in sync; there are 0
+When using CUPS on Linux / MacOS, ensure that your server has sharing enabled, and that the printer you wish to share is marked as shared as well. This is a requirement for `cloud-print-connector` to see and share the printer via Google Cloud Print
