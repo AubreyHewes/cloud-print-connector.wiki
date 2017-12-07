@@ -1,5 +1,3 @@
-Welcome to the Google Cloud Print Connector wiki!
-
 # Windows Users
 Get started by [installing the Windows MSI](Windows-MSI-Installation)
 
