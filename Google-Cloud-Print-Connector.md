@@ -1,5 +1,5 @@
 # Windows Users
-Get started by [installing the Windows MSI](Windows-MSI-Installation)
+Get started by [installing the Windows MSI](Windows-MSI-Installation).
 
 # Linux / MacOS and Advanced Windows Users
 Get started with the [Build From Source](Build-from-source) instructions.
