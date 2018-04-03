@@ -70,7 +70,7 @@ $ xcodebuild -license
 Install some dev packages.
 
 ```
-$ pacman -S mingw-w64-x86_64-go mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cairo mingw-w64-x86_64-poppler git bzr
+$ pacman -S mingw-w64-$(arch)-go mingw-w64-$(arch)-pkg-config mingw-w64-$(arch)-gcc mingw-w64-$(arch)-cairo mingw-w64-$(arch)-poppler git bzr
 ```
 
 Then open the "MinGW-w64 Win64 Shell" and follow the Build instructions below.
