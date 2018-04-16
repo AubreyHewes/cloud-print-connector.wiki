@@ -11,4 +11,7 @@ nt.Event.EventData.Data} *>> connector.log
 ```
 #Option 2
 Get-EventLog -LogName application -Source 'Google Cloud Print Connector' | export-csv c:\GCPC_Event.txt -NoTypeInformation #You can also replace .txt with .csv
+
+#Just Errors
+Get-EventLog -LogName application -Source 'Google Cloud Print Connector' | Where EntryType -eq Error | export-csv c:\GCPC_Event.txt -NoTypeInformation
 ```
