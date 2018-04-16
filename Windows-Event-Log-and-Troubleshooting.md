@@ -8,3 +8,5 @@ TODO: This command works but lacks timestamps and seems overly complicated. If a
 Get-WinEvent -LogName Application -FilterXPath "*[System[Provider[@Name='Google Cloud Print Connector']]]" -Oldest | foreach-object { $event = [xml]$_.ToXml(); Write-Host $eve
 nt.Event.EventData.Data} *>> connector.log
 ```
+#Option 2
+Get-EventLog -LogName application -Source 'Google Cloud Print Connector' | export-csv c:\GCPC_Event.txt -NoTypeInformation #You can also replace .txt with .csv
