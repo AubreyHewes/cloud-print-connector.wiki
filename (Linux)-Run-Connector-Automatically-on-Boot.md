@@ -75,7 +75,12 @@ su --login --command /home/pi/cups-connector/gcp-cups-connector pi &
 
 # Debian init.d aka start-stop-daemon
 
-An example startup script as below should work well in SysV init.d/ folder:
+An example startup script as below should work well in SysV init.d/ folder.
+Assumptions 2 and 4 differ in location of binaries and config files:
+2) gcp-cups-connector is located at /usr/local/bin/gcp-cups-connector
+4) gcp-cups-connector.config.json is located at /etc/gcp/gcp-cups-connector.config.json 
+
+A pid file is created at the canonical location /var/run/gcp-cups-connector/gcp-cups-connector.pid .
 
 ```
 #! /bin/sh
